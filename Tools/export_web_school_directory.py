@@ -27,12 +27,38 @@ def unpack(source: Path, declaration: str) -> list[list[str]]:
 
 
 def main() -> None:
-    colleges = [
-        {"name": row[1], "level": row[4], "state": row[5]}
-        for row in unpack(ROOT / "Sources/CollegeData.swift", "colleges")
-    ]
+    field_root = ROOT / "Sources/inspirational assets/Fields"
+    colleges = []
+    for row in unpack(ROOT / "Sources/CollegeData.swift", "colleges"):
+        field = f"{row[4]}/{row[3]}/{row[1]}.png"
+        if not (field_root / field).is_file():
+            raise FileNotFoundError(f"Missing stadium art for {row[1]}: {field}")
+        colleges.append({
+            "name": row[1],
+            "level": row[4],
+            "state": row[5],
+            "conference": row[3],
+            "abbreviation": row[2],
+            "mascot": row[6],
+            "primary": f"#{row[7]}",
+            "accent": f"#{row[8]}",
+            "field": field,
+        })
+    shared_field = "Shared/High school.png"
+    if not (field_root / shared_field).is_file():
+        raise FileNotFoundError(f"Missing shared high-school field art: {shared_field}")
     high_schools = [
-        {"name": row[1], "level": "HS", "state": row[2]}
+        {
+            "name": row[1],
+            "level": "HS",
+            "state": row[2],
+            "conference": "",
+            "abbreviation": row[1][:3].upper(),
+            "mascot": row[3],
+            "primary": f"#{row[4]}",
+            "accent": f"#{row[5]}",
+            "field": shared_field,
+        }
         for row in unpack(ROOT / "Sources/SchoolData.swift", "highSchools")
     ]
     output = ROOT / "site/data"

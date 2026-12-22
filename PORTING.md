@@ -10,6 +10,12 @@ Read this before starting a session. Update it at the end of every session, incl
 - Added a Pages Actions workflow that publishes only `site/`, preserving the native iOS project and its existing build workflow. Linked the browser experience from the README.
 - This is a new web experience, not a JavaScript-to-Swift port. No Swift code, iOS assets or native save formats were changed. Node syntax and generated-directory counts passed; browser checks covered each school level, show editing and playback, game cues and clock, challenges, browser save/restore, JSON import, and mobile overflow. No iOS compiler, simulator or physical-device checks apply. The Pages deployment still requires the repository's Pages source to be set to GitHub Actions.
 
+## December 22, 2026 · Retro stadium fields
+
+- Restyled the web game around an original pixel-football presentation. College directory exports now include team colors, abbreviations, mascots, conferences and verified stadium image paths; high schools use the shared field. Stadium art loads only for the selected home or rival venue from public GitHub raw files, with a built-in pixel-field fallback.
+- Added home/away venue switching, a pixel scoreboard and blocky band performers, plus school identity in the show header and profile. The native Swift game and build workflow remain unchanged.
+- Validation: `node --check site/app.js`; regenerated and checked all 427 college and 13,579 high-school records and field paths; local browser checks loaded Liberty and Kennesaw State stadiums, confirmed shared high-school art, observed no browser console errors, and verified no horizontal overflow at 320 px. No iOS compiler, simulator or physical-device checks apply. Stadium images need a network connection; the fallback remains playable when raw-file access fails. Pages deployment has not yet been run for this change.
+
 ## Reference builds
 
 The December 17 running, defense, special teams and offense studies use public-trial `3296DF2`. The supplied Florida at Florida State recording shows a fast kickoff sequence around 13.6–14.8 seconds of part 1 and a slower example around 102–104 seconds. Both show the fielding spot, return quality and a fresh possession description. Part 2 provides more passing and defensive snaps. Use the original files privately. The timings in the blocking comments describe stationary QB medians, not guaranteed time or a measurement of those phone plays.

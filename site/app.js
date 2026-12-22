@@ -3,6 +3,7 @@
 
   const SAVE_KEY = "marching-band-ultimate-show-v1";
   const SNAPSHOT_KEY = `${SAVE_KEY}-snapshot`;
+  const FIELD_ASSET_ROOT = "https://raw.githubusercontent.com/America3/Marching-Band-Ultimate/main/Sources/inspirational%20assets/Fields";
   const initialShow = () => ({
     version: 1,
     showTitle: "Friday Night Lights",
@@ -11,6 +12,14 @@
     opponent: "Rival U",
     primary: "#E5B94F",
     accent: "#F5F1E7",
+    schoolAbbreviation: "BAND",
+    schoolMascot: "Marchers",
+    schoolConference: "",
+    fieldPath: "",
+    opponentAbbreviation: "RIVAL",
+    opponentPrimary: "#B84B44",
+    opponentFieldPath: "",
+    venue: "home",
     bandSize: 56,
     tempo: 120,
     reputation: 0,
@@ -52,6 +61,8 @@
   let challengeExpected = 0;
   let schoolDirectory = [];
   let directoryRequest = 0;
+  let stadiumImage = null;
+  let stadiumRequest = 0;
 
   const cueSongs = {
     pregame: [392, 523, 659, 784, 659, 523],
@@ -71,6 +82,18 @@
 
   function validHex(value) {
     return typeof value === "string" && /^#[0-9a-f]{6}$/i.test(value);
+  }
+
+  function safeFieldPath(value) {
+    if (typeof value !== "string") return "";
+    const parts = value.split("/");
+    if (![2, 3].includes(parts.length) || !parts.at(-1)?.toLowerCase().endsWith(".png")) return "";
+    if (parts.some((part) => !part || part === "." || part === ".." || /[\\?#\u0000-\u001f]/.test(part))) return "";
+    return value;
+  }
+
+  function abbreviation(value) {
+    return safeText(value, "BAND", 8).replace(/[^a-z0-9]/gi, "").slice(0, 5).toUpperCase() || "BAND";
   }
 
   function clamp(value, min, max) {
@@ -154,6 +177,14 @@
       opponent: safeText(value.opponent, "Rival U"),
       primary: validHex(value.primary) ? value.primary : "#E5B94F",
       accent: validHex(value.accent) ? value.accent : "#F5F1E7",
+      schoolAbbreviation: abbreviation(value.schoolAbbreviation || value.school),
+      schoolMascot: safeText(value.schoolMascot, "Marchers", 40),
+      schoolConference: safeText(value.schoolConference, "", 48),
+      fieldPath: safeFieldPath(value.fieldPath),
+      opponentAbbreviation: abbreviation(value.opponentAbbreviation || value.opponent),
+      opponentPrimary: validHex(value.opponentPrimary) ? value.opponentPrimary : "#B84B44",
+      opponentFieldPath: safeFieldPath(value.opponentFieldPath),
+      venue: value.venue === "away" ? "away" : "home",
       bandSize: [24, 40, 56, 72, 96, 120].includes(Number(value.bandSize)) ? Number(value.bandSize) : 56,
       tempo: clamp(Number(value.tempo) || 120, 72, 180),
       reputation: clamp(Number(value.reputation) || 0, 0, 999999),
@@ -205,6 +236,15 @@
     $("#rosterCount").textContent = String(state.bandSize);
     $("#homeScoreName").textContent = state.school.toUpperCase();
     $("#opponentScoreName").textContent = state.opponent.toUpperCase();
+    $("#teamInfo").textContent = state.schoolConference
+      ? `${state.schoolConference} · ${state.schoolMascot}`
+      : state.schoolMascot;
+    $("#schoolCrest").textContent = state.schoolAbbreviation;
+    $("#schoolCrest").title = `${state.school} ${state.schoolMascot}`;
+    $("#schoolCrest").style.setProperty("--primary-band", state.primary);
+    const venueButton = $("#venueToggleButton");
+    venueButton.setAttribute("aria-pressed", String(state.venue === "away"));
+    venueButton.innerHTML = `${state.venue === "away" ? "AWAY" : "HOME"} <span>field</span>`;
     $("#trackCount").textContent = String(state.formations.length).padStart(2, "0");
     const current = state.formations[state.current];
     const formationNameField = $("#formationNameInput");
@@ -273,6 +313,7 @@
     const seconds = state.seconds % 60;
     $("#clockLabel").textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
     $("#downLabel").textContent = state.seconds < 420 ? "3RD & 6" : "1ST & 10";
+    drawField();
   }
 
   function renderReputation() {
@@ -295,15 +336,22 @@
       const count = schoolDirectory.length.toLocaleString();
       $("#schoolDirectoryHint").textContent = `${count} ${category} included · custom school names welcome.`;
       updateSchoolSuggestions();
+      const currentEntry = findDirectoryEntry(state.school);
+      if (currentEntry && (!state.fieldPath || state.fieldPath !== currentEntry.field)) {
+        applySchoolEntry(currentEntry);
+      } else {
+        loadStadiumArt();
+      }
     } catch (error) {
       if (request !== directoryRequest) return;
       schoolDirectory = [];
       $("#schoolDirectoryHint").textContent = `Directory unavailable: ${error.message} You can still type any school name.`;
+      loadStadiumArt();
     }
   }
 
-  function updateSchoolSuggestions() {
-    const query = refs.school.value.trim().toLocaleLowerCase();
+  function updateSchoolSuggestions(input = refs.school) {
+    const query = input.value.trim().toLocaleLowerCase();
     const list = $("#schoolDirectory");
     list.replaceChildren();
     if (query.length < 2) return;
@@ -315,6 +363,82 @@
       option.value = `${entry.name}, ${entry.state}`;
       return option;
     }));
+  }
+
+  function findDirectoryEntry(value) {
+    const query = value.trim().toLocaleLowerCase();
+    return schoolDirectory.find((entry) =>
+      `${entry.name}, ${entry.state}`.toLocaleLowerCase() === query ||
+      entry.name.toLocaleLowerCase() === query
+    );
+  }
+
+  function fieldAssetUrl(path) {
+    const safePath = safeFieldPath(path);
+    if (!safePath) return "";
+    return `${FIELD_ASSET_ROOT}/${safePath.split("/").map(encodeURIComponent).join("/")}`;
+  }
+
+  function loadStadiumArt() {
+    const request = ++stadiumRequest;
+    stadiumImage = null;
+    const notice = $("#fieldArtNotice");
+    const selectedField = state.venue === "away"
+      ? { path: state.opponentFieldPath, name: state.opponent, shared: state.division === "High School" }
+      : { path: state.fieldPath, name: state.school, shared: state.division === "High School" };
+    if (!selectedField.path) {
+      notice.textContent = `Retro field template · ${state.venue === "away" ? "rival" : "home"} stadium art is unavailable.`;
+      notice.hidden = false;
+      drawField();
+      return;
+    }
+    notice.textContent = selectedField.shared
+      ? `Loading shared ${state.venue === "away" ? "rival" : "home"} high-school stadium art…`
+      : `Loading ${selectedField.name} stadium art…`;
+    notice.hidden = false;
+    const image = new Image();
+    image.decoding = "async";
+    image.onload = () => {
+      if (request !== stadiumRequest) return;
+      stadiumImage = image;
+      notice.textContent = selectedField.shared
+        ? "Shared high-school stadium field."
+        : `${selectedField.name} stadium field.`;
+      drawField();
+    };
+    image.onerror = () => {
+      if (request !== stadiumRequest) return;
+      stadiumImage = null;
+      notice.textContent = "Team stadium art unavailable; showing the retro field template instead.";
+      drawField();
+    };
+    image.src = fieldAssetUrl(selectedField.path);
+  }
+
+  function applySchoolEntry(entry, updateName = true) {
+    if (updateName) state.school = entry.name;
+    state.schoolAbbreviation = abbreviation(entry.abbreviation || entry.name);
+    state.schoolMascot = safeText(entry.mascot, "Marchers", 40);
+    state.schoolConference = safeText(entry.conference, "", 48);
+    state.fieldPath = safeFieldPath(entry.field);
+    if (validHex(entry.primary)) state.primary = entry.primary.toUpperCase();
+    if (validHex(entry.accent)) state.accent = entry.accent.toUpperCase();
+    applyColors();
+    renderLabels();
+    loadStadiumArt();
+    persist();
+  }
+
+  function applyOpponentEntry(entry) {
+    state.opponent = entry.name;
+    state.opponentAbbreviation = abbreviation(entry.abbreviation || entry.name);
+    state.opponentPrimary = validHex(entry.primary) ? entry.primary.toUpperCase() : "#B84B44";
+    state.opponentFieldPath = safeFieldPath(entry.field);
+    refs.opponent.value = state.opponent;
+    renderLabels();
+    if (state.venue === "away") loadStadiumArt();
+    else renderScore();
+    persist();
   }
 
   function selectFormation(index, animate = true) {
@@ -331,38 +455,49 @@
   }
 
   function createPositions(formation, count, width, height) {
+    const area = drillArea(width, height);
     if (formation.custom && formation.custom.length === count) {
-      return formation.custom.map((point) => ({ x: point.x * width, y: point.y * height }));
+      return formation.custom.map((point) => ({
+        x: area.left + point.x * area.width,
+        y: area.top + point.y * area.height
+      }));
     }
     const out = [];
     const cols = Math.max(5, Math.ceil(Math.sqrt(count * 1.7)));
     const rows = Math.ceil(count / cols);
-    const centerX = width * .5;
-    const centerY = height * .5;
+    const centerX = area.left + area.width * .5;
+    const centerY = area.top + area.height * .5;
     for (let i = 0; i < count; i++) {
       const row = Math.floor(i / cols);
       const col = i % cols;
-      const x = width * (.23 + .54 * (col + .5) / cols);
-      const y = height * (.26 + .48 * (row + .5) / rows);
+      const x = area.left + area.width * (.23 + .54 * (col + .5) / cols);
+      const y = area.top + area.height * (.26 + .48 * (row + .5) / rows);
       let point = { x, y };
       if (formation.type === "arrow") {
         const side = i % 2 === 0 ? -1 : 1;
         const rank = Math.floor(i / 2);
         const span = (rank % Math.ceil(count / 2)) / Math.ceil(count / 2);
         const depth = Math.floor(rank / Math.ceil(count / 2));
-        point = { x: centerX + side * width * (.035 + span * .29), y: centerY - height * .14 + depth * height * .055 + span * height * .23 };
+        point = { x: centerX + side * area.width * (.035 + span * .29), y: centerY - area.height * .14 + depth * area.height * .055 + span * area.height * .23 };
       } else if (formation.type === "diamond") {
         const angle = i * 2.399963;
         const radius = Math.sqrt((i + .5) / count);
-        point = { x: centerX + Math.cos(angle) * width * .25 * radius, y: centerY + Math.sin(angle) * height * .36 * radius };
+        point = { x: centerX + Math.cos(angle) * area.width * .25 * radius, y: centerY + Math.sin(angle) * area.height * .36 * radius };
       } else if (formation.type === "star") {
         const angle = (i / count) * Math.PI * 2 - Math.PI / 2;
         const radius = .11 + .16 * ((i % 6) / 5);
-        point = { x: centerX + Math.cos(angle) * width * radius, y: centerY + Math.sin(angle) * height * radius };
+        point = { x: centerX + Math.cos(angle) * area.width * radius, y: centerY + Math.sin(angle) * area.height * radius };
       }
-      out.push({ x: clamp(point.x, width * .08, width * .92), y: clamp(point.y, height * .12, height * .88) });
+      out.push({
+        x: clamp(point.x, area.left + area.width * .06, area.left + area.width * .94),
+        y: clamp(point.y, area.top + area.height * .06, area.top + area.height * .94)
+      });
     }
     return out;
+  }
+
+  function drillArea(width, height) {
+    return { left: width * .12, top: height * .265, width: width * .76, height: height * .47 };
   }
 
   function currentPositions() {
@@ -370,55 +505,23 @@
   }
 
   function performerColor(index) {
-    const fraction = index / state.bandSize;
-    if (fraction > .86) return "#d9826b";
-    if (fraction > .72) return "#c89be0";
-    if (fraction > .5) return "#a6ce92";
-    return index % 4 === 0 ? state.accent : state.primary;
+    return index % 5 === 0 ? state.accent : state.primary;
   }
 
   function drawField() {
     const { width, height } = canvas;
     if (!width || !height) return;
     ctx.clearRect(0, 0, width, height);
-    ctx.fillStyle = "#397343";
+    ctx.imageSmoothingEnabled = false;
+    ctx.fillStyle = "#19251c";
     ctx.fillRect(0, 0, width, height);
-    const left = width * .035;
-    const top = height * .09;
-    const fieldWidth = width - left * 2;
-    const fieldHeight = height - top * 2;
-    const stripeWidth = fieldWidth / 12;
-    for (let i = 0; i < 12; i++) {
-      ctx.fillStyle = i % 2 ? "rgba(10,36,19,.055)" : "rgba(219,238,199,.045)";
-      ctx.fillRect(left + i * stripeWidth, top, stripeWidth, fieldHeight);
+    if (stadiumImage) {
+      const imageHeight = width * stadiumImage.naturalHeight / stadiumImage.naturalWidth;
+      ctx.drawImage(stadiumImage, 0, (height - imageHeight) / 2, width, imageHeight);
+    } else {
+      drawRetroField(width, height);
     }
-    ctx.strokeStyle = "rgba(242,246,226,.74)";
-    ctx.lineWidth = Math.max(1.3, width / 650);
-    ctx.strokeRect(left, top, fieldWidth, fieldHeight);
-    ctx.setLineDash([]);
-    for (let i = 1; i < 10; i++) {
-      const x = left + fieldWidth * i / 10;
-      ctx.beginPath();
-      ctx.moveTo(x, top);
-      ctx.lineTo(x, top + fieldHeight);
-      ctx.strokeStyle = "rgba(242,246,226,.52)";
-      ctx.lineWidth = Math.max(1, width / 1000);
-      ctx.stroke();
-    }
-    for (let i = 0; i <= 10; i++) {
-      const x = left + fieldWidth * i / 10;
-      const label = i === 0 || i === 10 ? "G" : String(Math.min(i, 10 - i) * 10);
-      ctx.fillStyle = "rgba(244,247,224,.8)";
-      ctx.font = `700 ${Math.max(9, width / 100)}px system-ui, sans-serif`;
-      ctx.textAlign = "center";
-      ctx.fillText(label, x, top + fieldHeight * .11);
-      ctx.fillText(label, x, top + fieldHeight * .91);
-    }
-    ctx.fillStyle = "rgba(247,245,222,.18)";
-    ctx.font = `900 ${Math.max(26, width / 13)}px Georgia, serif`;
-    ctx.textAlign = "center";
-    ctx.textBaseline = "middle";
-    ctx.fillText("MBU", width / 2, height / 2);
+    drawPixelScoreboard(width, height);
     const formation = state.formations[state.current];
     let positions = createPositions(formation, state.bandSize, width, height);
     if (transitionFrom && transitionFrom.length === positions.length) {
@@ -432,40 +535,112 @@
     }
     if (dragging >= 0 && dragPositions) positions = dragPositions;
     positions.forEach((point, index) => {
-      const radius = Math.max(4, width / 150);
-      ctx.beginPath();
-      ctx.arc(point.x, point.y, radius + 1.4, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(9,19,11,.58)";
-      ctx.fill();
-      ctx.beginPath();
-      ctx.arc(point.x, point.y, radius, 0, Math.PI * 2);
+      const unit = Math.max(2, Math.round(width / 300));
+      const spriteWidth = unit * 2;
+      const spriteHeight = unit * 3;
+      const px = Math.round(point.x - spriteWidth / 2);
+      const py = Math.round(point.y - unit / 2);
+      ctx.fillStyle = "rgba(7,12,8,.75)";
+      ctx.fillRect(px, py, spriteWidth + unit, spriteHeight + unit);
       ctx.fillStyle = performerColor(index);
-      ctx.fill();
+      ctx.fillRect(px, py, spriteWidth, spriteHeight);
+      ctx.fillStyle = "#f4e5bb";
+      ctx.fillRect(px - unit, py, spriteWidth + unit * 2, unit);
+      ctx.fillStyle = state.accent;
+      ctx.fillRect(px + unit / 2, py + unit, unit, unit);
       if (index === dragging) {
-        ctx.beginPath();
-        ctx.arc(point.x, point.y, radius + 4, 0, Math.PI * 2);
         ctx.strokeStyle = "#fff8d8";
-        ctx.lineWidth = 2;
-        ctx.stroke();
+        ctx.lineWidth = unit;
+        ctx.strokeRect(point.x - spriteWidth, point.y - spriteWidth, spriteWidth * 2, spriteHeight * 2);
       }
     });
     if (transitionFrom || dragging >= 0) animationFrame = requestAnimationFrame(drawField);
   }
 
+  function drawRetroField(width, height) {
+    const left = width * .12;
+    const top = height * .265;
+    const fieldWidth = width * .76;
+    const fieldHeight = height * .47;
+    ctx.fillStyle = "#26372b";
+    ctx.fillRect(0, 0, width, top);
+    ctx.fillRect(0, top + fieldHeight, width, height - top - fieldHeight);
+    const crowdStep = Math.max(7, width / 100);
+    for (let x = 0; x < width; x += crowdStep) {
+      ctx.fillStyle = ["#d0b85e", "#d9d4b8", "#5c8bb4", "#bc6a56"][Math.floor(x / crowdStep) % 4];
+      ctx.fillRect(x, height * .08, Math.max(2, width / 240), height * .08);
+      ctx.fillRect(x, height * .85, Math.max(2, width / 240), height * .08);
+    }
+    ctx.fillStyle = state.primary;
+    ctx.fillRect(left - width * .055, top, width * .055, fieldHeight);
+    ctx.fillStyle = state.opponentPrimary;
+    ctx.fillRect(left + fieldWidth, top, width * .055, fieldHeight);
+    for (let i = 0; i < 10; i++) {
+      ctx.fillStyle = i % 2 ? "#3d7947" : "#43804b";
+      ctx.fillRect(left + fieldWidth * i / 10, top, fieldWidth / 10, fieldHeight);
+    }
+    ctx.strokeStyle = "rgba(248,242,212,.8)";
+    ctx.lineWidth = Math.max(2, width / 500);
+    ctx.strokeRect(left, top, fieldWidth, fieldHeight);
+    for (let i = 1; i < 10; i++) {
+      const x = left + fieldWidth * i / 10;
+      ctx.fillRect(x - ctx.lineWidth / 2, top, ctx.lineWidth, fieldHeight);
+    }
+    ctx.fillStyle = "#f0e7ca";
+    ctx.font = `900 ${Math.max(8, width / 100)}px ui-monospace, monospace`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    for (let i = 1; i < 10; i++) {
+      const x = left + fieldWidth * i / 10;
+      const yard = Math.min(i, 10 - i) * 10;
+      ctx.fillText(String(yard), x, top + fieldHeight * .2);
+      ctx.fillText(String(yard), x, top + fieldHeight * .8);
+    }
+  }
+
+  function drawPixelScoreboard(width, height) {
+    const boxWidth = Math.min(width * .68, 760);
+    const boxHeight = Math.max(30, Math.round(width / 40));
+    const x = (width - boxWidth) / 2;
+    const y = Math.max(3, height * .018);
+    const teamWidth = boxWidth * .28;
+    const scoreWidth = boxWidth * .105;
+    ctx.fillStyle = "#10150f";
+    ctx.fillRect(x, y, boxWidth, boxHeight);
+    ctx.strokeStyle = "#e7dcb6";
+    ctx.lineWidth = Math.max(2, width / 600);
+    ctx.strokeRect(x, y, boxWidth, boxHeight);
+    ctx.fillStyle = state.primary;
+    ctx.fillRect(x + 2, y + 2, teamWidth - 2, boxHeight - 4);
+    ctx.fillStyle = state.opponentPrimary;
+    ctx.fillRect(x + boxWidth - teamWidth + 2, y + 2, teamWidth - 4, boxHeight - 4);
+    ctx.fillStyle = "#f8f2dc";
+    ctx.textBaseline = "middle";
+    ctx.textAlign = "center";
+    ctx.font = `900 ${Math.max(10, width / 100)}px ui-monospace, monospace`;
+    ctx.fillText(state.schoolAbbreviation, x + teamWidth / 2, y + boxHeight / 2);
+    ctx.fillText(state.opponentAbbreviation, x + boxWidth - teamWidth / 2, y + boxHeight / 2);
+    ctx.font = `900 ${Math.max(13, width / 72)}px ui-monospace, monospace`;
+    ctx.fillText(String(state.score[0]).padStart(2, "0"), x + teamWidth + scoreWidth / 2, y + boxHeight / 2);
+    ctx.fillText(String(state.score[1]).padStart(2, "0"), x + boxWidth - teamWidth - scoreWidth / 2, y + boxHeight / 2);
+    ctx.font = `800 ${Math.max(8, width / 135)}px ui-monospace, monospace`;
+    ctx.fillText(`Q${state.quarter}  ${String(Math.floor(state.seconds / 60)).padStart(2, "0")}:${String(state.seconds % 60).padStart(2, "0")}`, x + boxWidth / 2, y + boxHeight / 2);
+  }
+
   function drawMiniPreview(preview, formation) {
     const mini = preview.getContext("2d");
-    mini.fillStyle = "#397343";
+    mini.fillStyle = "#26372b";
     mini.fillRect(0, 0, preview.width, preview.height);
+    mini.fillStyle = "#397343";
+    mini.fillRect(preview.width * .12, preview.height * .265, preview.width * .76, preview.height * .47);
     for (let i = 1; i < 10; i++) {
       mini.fillStyle = "rgba(241,245,224,.48)";
-      mini.fillRect(preview.width * i / 10, 0, 1, preview.height);
+      mini.fillRect(preview.width * (.12 + .76 * i / 10), preview.height * .265, 1, preview.height * .47);
     }
     const positions = createPositions(formation, Math.min(36, state.bandSize), preview.width, preview.height);
     positions.forEach((point, index) => {
-      mini.beginPath();
-      mini.arc(point.x, point.y, 3.2, 0, Math.PI * 2);
       mini.fillStyle = index % 4 === 0 ? state.accent : state.primary;
-      mini.fill();
+      mini.fillRect(point.x - 2, point.y - 2, 4, 5);
     });
   }
 
@@ -474,7 +649,7 @@
     if (!rect.width) return;
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
     const width = Math.round(rect.width * ratio);
-    const height = Math.round(rect.width * 570 / 1200 * ratio);
+    const height = Math.round(rect.width * 340 / 1200 * ratio);
     if (canvas.width !== width || canvas.height !== height) {
       canvas.width = width;
       canvas.height = height;
@@ -509,15 +684,23 @@
   canvas.addEventListener("pointermove", (event) => {
     if (dragging < 0 || !dragPositions) return;
     const point = pointerCoordinates(event);
-    const marginX = canvas.width * .055;
-    const marginY = canvas.height * .13;
-    dragPositions[dragging] = { x: clamp(point.x, marginX, canvas.width - marginX), y: clamp(point.y, marginY, canvas.height - marginY) };
+    const area = drillArea(canvas.width, canvas.height);
+    const marginX = area.width * .04;
+    const marginY = area.height * .04;
+    dragPositions[dragging] = {
+      x: clamp(point.x, area.left + marginX, area.left + area.width - marginX),
+      y: clamp(point.y, area.top + marginY, area.top + area.height - marginY)
+    };
     drawField();
   });
   function finishDrag() {
     if (dragging < 0 || !dragPositions) return;
     const formation = state.formations[state.current];
-    formation.custom = dragPositions.map((point) => ({ x: point.x / canvas.width, y: point.y / canvas.height }));
+    const area = drillArea(canvas.width, canvas.height);
+    formation.custom = dragPositions.map((point) => ({
+      x: (point.x - area.left) / area.width,
+      y: (point.y - area.top) / area.height
+    }));
     dragging = -1;
     dragPositions = null;
     renderTimeline();
@@ -757,8 +940,26 @@
 
   refs.school.addEventListener("input", () => {
     state.school = safeText(refs.school.value, "Your School");
+    if (!findDirectoryEntry(state.school) && state.fieldPath) {
+      state.fieldPath = "";
+      loadStadiumArt();
+    }
     renderLabels();
     updateSchoolSuggestions();
+    persist();
+  });
+  refs.school.addEventListener("change", () => {
+    const entry = findDirectoryEntry(refs.school.value);
+    if (entry) {
+      applySchoolEntry(entry);
+      return;
+    }
+    state.schoolAbbreviation = abbreviation(state.school);
+    state.schoolMascot = "Marchers";
+    state.schoolConference = "";
+    state.fieldPath = "";
+    renderLabels();
+    loadStadiumArt();
     persist();
   });
   $("#showTitleInput").addEventListener("input", () => {
@@ -774,17 +975,49 @@
   });
   refs.division.addEventListener("change", () => {
     state.division = refs.division.value;
+    state.schoolAbbreviation = abbreviation(state.school);
+    state.schoolMascot = "Marchers";
+    state.schoolConference = "";
+    state.fieldPath = "";
+    state.opponentFieldPath = "";
     renderLabels();
+    loadStadiumArt();
     loadSchoolDirectory();
     persist();
   });
   refs.opponent.addEventListener("input", () => {
     state.opponent = safeText(refs.opponent.value, "Rival U");
+    state.opponentAbbreviation = abbreviation(state.opponent);
+    state.opponentFieldPath = "";
+    state.opponentPrimary = "#B84B44";
     renderScore();
+    updateSchoolSuggestions(refs.opponent);
+    if (state.venue === "away") loadStadiumArt();
+    persist();
+  });
+  refs.opponent.addEventListener("change", () => {
+    const entry = findDirectoryEntry(refs.opponent.value);
+    if (entry) {
+      applyOpponentEntry(entry);
+      return;
+    }
+    state.opponent = safeText(refs.opponent.value, "Rival U");
+    state.opponentAbbreviation = abbreviation(state.opponent);
+    state.opponentPrimary = "#B84B44";
+    state.opponentFieldPath = "";
+    renderLabels();
+    if (state.venue === "away") loadStadiumArt();
+    else renderScore();
     persist();
   });
   refs.primary.addEventListener("input", () => { state.primary = refs.primary.value.toUpperCase(); applyColors(); renderTimeline(); drawField(); persist(); });
   refs.accent.addEventListener("input", () => { state.accent = refs.accent.value.toUpperCase(); applyColors(); renderTimeline(); drawField(); persist(); });
+  $("#venueToggleButton").addEventListener("click", () => {
+    state.venue = state.venue === "home" ? "away" : "home";
+    renderLabels();
+    loadStadiumArt();
+    persist();
+  });
   refs.bandSize.addEventListener("change", () => {
     state.bandSize = Number(refs.bandSize.value);
     state.formations.forEach((formation) => { formation.custom = null; });
@@ -831,9 +1064,10 @@
     const center = positions.reduce((sum, point) => ({ x: sum.x + point.x / positions.length, y: sum.y + point.y / positions.length }), { x: 0, y: 0 });
     const offsetX = canvas.width / 2 - center.x;
     const offsetY = canvas.height / 2 - center.y;
+    const area = drillArea(canvas.width, canvas.height);
     state.formations[state.current].custom = positions.map((point) => ({
-      x: clamp(point.x + offsetX, canvas.width * .08, canvas.width * .92) / canvas.width,
-      y: clamp(point.y + offsetY, canvas.height * .12, canvas.height * .88) / canvas.height
+      x: (clamp(point.x + offsetX, area.left + area.width * .04, area.left + area.width * .96) - area.left) / area.width,
+      y: (clamp(point.y + offsetY, area.top + area.height * .04, area.top + area.height * .96) - area.top) / area.height
     }));
     renderTimeline();
     drawField();

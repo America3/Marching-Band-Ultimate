@@ -46,18 +46,20 @@
             <div class="field-title">
               <span class="status-tag" id="modeTag">SHOW DESIGNER</span>
               <h2 id="schoolHeading">Your School</h2>
-              <p><span id="divisionHeading">FBS</span><span class="separator">/</span><span id="bandHeading">56 musicians</span></p>
+              <p><span id="divisionHeading">FBS</span><span class="separator">/</span><span id="teamInfo">Marchers</span><span class="separator">/</span><span id="bandHeading">56 musicians</span></p>
             </div>
             <div class="canvas-tools">
+              <button class="small-button" id="venueToggleButton" type="button" aria-pressed="false" title="Switch between home and rival stadiums">🏟 <span>Home field</span></button>
               <button class="small-button" id="centerButton" type="button" title="Center the formation">◎ <span>Center</span></button>
               <button class="small-button" id="clearButton" type="button" title="Reset current formation">↺ <span>Reset</span></button>
             </div>
           </div>
           <div class="canvas-wrap">
-            <canvas id="fieldCanvas" width="1200" height="570" aria-label="Editable marching band drill field. Drag musicians to change their positions."></canvas>
+            <canvas id="fieldCanvas" width="1200" height="340" aria-label="Pixel-art stadium and editable marching band drill. Drag musicians to change their positions."></canvas>
             <div class="canvas-hint" id="canvasHint"><span>↖</span> Drag a marcher to edit the drill</div>
             <div class="formation-badge"><span class="pulse-dot"></span><span id="formationBadge">01 / 04</span></div>
           </div>
+          <p class="field-art-notice" id="fieldArtNotice" role="status" hidden></p>
           <div class="field-controls">
             <div class="control-group">
               <label for="formationSelect">CURRENT FORMATION</label>
@@ -89,7 +91,7 @@
           <section class="side-card school-card" data-view-panel="builder">
             <div class="card-heading">
               <div><p class="eyebrow">THE BAND</p><h3>School profile</h3></div>
-              <span class="crest" aria-hidden="true">✦</span>
+              <span class="crest" id="schoolCrest" aria-hidden="true">BAND</span>
             </div>
             <label class="field-label" for="showTitleInput">HALFTIME SHOW TITLE</label>
             <input id="showTitleInput" class="text-input" maxlength="64" placeholder="Give your show a name">
@@ -138,7 +140,7 @@
             </div>
             <div class="game-clock"><span id="quarterLabel">Q1</span><strong id="clockLabel">15:00</strong><span id="downLabel">1ST &amp; 10</span></div>
             <label class="field-label" for="opponentInput">RIVAL SCHOOL</label>
-            <input id="opponentInput" class="text-input" maxlength="64" placeholder="Name your rival">
+            <input id="opponentInput" class="text-input" maxlength="64" list="schoolDirectory" placeholder="Name your rival">
             <p class="cue-label">CALL THE BAND</p>
             <div class="cue-grid">
               <button class="cue-button" type="button" data-cue="pregame"><span>♬</span>Stand tune</button>
