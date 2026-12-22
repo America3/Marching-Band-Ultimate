@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101812">
+    <meta name="description" content="Build marching band halftime shows, design drill, and play band cues on game day. Free, browser-based and made for every school.">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+    <title>Marching Band Ultimate — Make your next great show</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to game</a>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Marching Band Ultimate home">
+        <span class="brand-mark" aria-hidden="true">M<span>B</span></span>
+        <span class="brand-name">MARCHING BAND <b>ULTIMATE</b></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" type="button" data-view="builder">Show builder</button>
+        <button class="nav-link" type="button" data-view="gameday">Game day</button>
+        <button class="nav-link" type="button" data-view="bandcamp">Band camp</button>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" id="soundToggle" type="button" aria-pressed="false" title="Toggle generated band audio">♫ <span>Sound off</span></button>
+        <button class="button button-quiet" id="saveButton" type="button">Save show</button>
+        <button class="button button-gold" id="exportButton" type="button">Export</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="intro">
+        <div>
+          <p class="eyebrow"><span class="live-dot"></span> YOUR FIELD. YOUR SOUND. YOUR SHOW.</p>
+          <h1>Make some <em>noise.</em></h1>
+          <p class="intro-copy">Design the drill. Bring the stands to life. Every school has a band.</p>
+        </div>
+        <div class="season-chip"><span class="season-icon" aria-hidden="true">✦</span><span><b>2026 SEASON</b><small>BUILD YOUR LEGACY</small></span></div>
+      </section>
+
+      <div class="workspace">
+        <section class="field-column" aria-label="Marching band field and show controls">
+          <div class="field-toolbar">
+            <div class="field-title">
+              <span class="status-tag" id="modeTag">SHOW DESIGNER</span>
+              <h2 id="schoolHeading">Your School</h2>
+              <p><span id="divisionHeading">FBS</span><span class="separator">/</span><span id="bandHeading">56 musicians</span></p>
+            </div>
+            <div class="canvas-tools">
+              <button class="small-button" id="centerButton" type="button" title="Center the formation">◎ <span>Center</span></button>
+              <button class="small-button" id="clearButton" type="button" title="Reset current formation">↺ <span>Reset</span></button>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="fieldCanvas" width="1200" height="570" aria-label="Editable marching band drill field. Drag musicians to change their positions."></canvas>
+            <div class="canvas-hint" id="canvasHint"><span>↖</span> Drag a marcher to edit the drill</div>
+            <div class="formation-badge"><span class="pulse-dot"></span><span id="formationBadge">01 / 04</span></div>
+          </div>
+          <div class="field-controls">
+            <div class="control-group">
+              <label for="formationSelect">CURRENT FORMATION</label>
+              <select id="formationSelect" aria-label="Current formation"></select>
+            </div>
+            <div class="control-group formation-name-control">
+              <label for="formationNameInput">FORMATION NAME</label>
+              <input id="formationNameInput" class="text-input" maxlength="28" aria-label="Rename current formation">
+            </div>
+            <div class="control-group tempo-control">
+              <label for="tempoInput">TEMPO <strong id="tempoValue">120</strong> BPM</label>
+              <input id="tempoInput" type="range" min="72" max="180" value="120">
+            </div>
+            <div class="field-actions">
+              <button class="button button-quiet" id="addFormationButton" type="button">＋ Formation</button>
+              <button class="button button-quiet" id="removeFormationButton" type="button">− Remove</button>
+              <button class="button button-gold play-button" id="playShowButton" type="button"><span aria-hidden="true">▶</span> Play show</button>
+            </div>
+          </div>
+          <div class="timeline-header">
+            <div><p class="eyebrow">YOUR DRILL</p><h3>Show timeline</h3></div>
+            <button class="text-button" id="shuffleShowButton" type="button">Shuffle order ↗</button>
+          </div>
+          <div class="timeline" id="timeline" aria-label="Show formation timeline"></div>
+          <p class="field-footnote"><span class="footnote-mark">i</span> Drag performers to shape your drill. Your show saves in this browser.</p>
+        </section>
+
+        <aside class="side-column" aria-label="Show settings and game modes">
+          <section class="side-card school-card" data-view-panel="builder">
+            <div class="card-heading">
+              <div><p class="eyebrow">THE BAND</p><h3>School profile</h3></div>
+              <span class="crest" aria-hidden="true">✦</span>
+            </div>
+            <label class="field-label" for="showTitleInput">HALFTIME SHOW TITLE</label>
+            <input id="showTitleInput" class="text-input" maxlength="64" placeholder="Give your show a name">
+            <label class="field-label" for="schoolInput">SCHOOL OR BAND NAME</label>
+            <input id="schoolInput" class="text-input" maxlength="64" autocomplete="organization" list="schoolDirectory" placeholder="Search or type any school">
+            <datalist id="schoolDirectory"></datalist>
+            <p class="directory-hint" id="schoolDirectoryHint">Search the included school directory or type a custom name.</p>
+            <div class="split-fields">
+              <div><label class="field-label" for="divisionInput">LEVEL</label>
+                <select id="divisionInput" class="text-input">
+                  <option value="FBS">NCAA · FBS</option>
+                  <option value="FCS">NCAA · FCS</option>
+                  <option value="D2">NCAA · Division II</option>
+                  <option value="High School">High School</option>
+                </select>
+              </div>
+              <div><label class="field-label" for="bandSizeInput">BAND SIZE</label>
+                <select id="bandSizeInput" class="text-input">
+                  <option value="24">24 musicians</option><option value="40">40 musicians</option>
+                  <option value="56" selected>56 musicians</option><option value="72">72 musicians</option>
+                  <option value="96">96 musicians</option><option value="120">120 musicians</option>
+                </select>
+              </div>
+            </div>
+            <div class="split-fields color-fields">
+              <label><span class="field-label">SCHOOL COLOR</span><span class="color-picker"><input id="primaryColorInput" type="color" aria-label="School color"><span id="primaryColorText">#E5B94F</span></span></label>
+              <label><span class="field-label">ACCENT COLOR</span><span class="color-picker"><input id="accentColorInput" type="color" aria-label="Accent color"><span id="accentColorText">#F5F1E7</span></span></label>
+            </div>
+            <div class="roster-stat"><span>PERFORMERS ON FIELD</span><b id="rosterCount">56</b></div>
+            <div class="instrument-legend">
+              <span><i class="legend-dot brass"></i>Brass</span><span><i class="legend-dot woodwind"></i>Winds</span>
+              <span><i class="legend-dot percussion"></i>Perc.</span><span><i class="legend-dot guard"></i>Guard</span>
+            </div>
+            <p class="privacy-note">No school list required: enter any FBS, FCS, D2, or high school program to make it yours.</p>
+          </section>
+
+          <section class="side-card game-card" data-view-panel="gameday" hidden>
+            <div class="card-heading">
+              <div><p class="eyebrow">FRIDAY NIGHT LIGHTS</p><h3>Game day</h3></div>
+              <span class="live-pill"><i></i> LIVE</span>
+            </div>
+            <div class="scoreboard">
+              <div><small id="homeScoreName">YOUR SCHOOL</small><strong id="homeScore">00</strong></div>
+              <span class="score-separator">—</span>
+              <div><small id="opponentScoreName">RIVAL U</small><strong id="opponentScore">00</strong></div>
+            </div>
+            <div class="game-clock"><span id="quarterLabel">Q1</span><strong id="clockLabel">15:00</strong><span id="downLabel">1ST &amp; 10</span></div>
+            <label class="field-label" for="opponentInput">RIVAL SCHOOL</label>
+            <input id="opponentInput" class="text-input" maxlength="64" placeholder="Name your rival">
+            <p class="cue-label">CALL THE BAND</p>
+            <div class="cue-grid">
+              <button class="cue-button" type="button" data-cue="pregame"><span>♬</span>Stand tune</button>
+              <button class="cue-button" type="button" data-cue="kickoff"><span>➤</span>Kickoff</button>
+              <button class="cue-button" type="button" data-cue="defense"><span>◆</span>Defense</button>
+              <button class="cue-button" type="button" data-cue="touchdown"><span>★</span>Touchdown</button>
+              <button class="cue-button" type="button" data-cue="halftime"><span>☼</span>Halftime</button>
+              <button class="cue-button" type="button" data-cue="timeout"><span>Ⅱ</span>Timeout</button>
+            </div>
+            <button class="button button-gold full-button" id="advanceGameButton" type="button">Advance game clock <span>↗</span></button>
+            <p class="game-log" id="gameLog" aria-live="polite">The band is ready. Set the tone.</p>
+          </section>
+
+          <section class="side-card camp-card" data-view-panel="bandcamp" hidden>
+            <div class="card-heading">
+              <div><p class="eyebrow">LEVEL UP YOUR BAND</p><h3>Band camp</h3></div>
+              <span class="camp-icon">♜</span>
+            </div>
+            <p class="camp-copy">Quick challenges to sharpen your timing, formations, and game-day instincts.</p>
+            <div class="challenge-list">
+              <button class="challenge-card" type="button" data-challenge="tempo"><span class="challenge-icon">♩</span><span><b>Tempo lock</b><small>Find the pocket at 120 BPM</small></span><span class="challenge-arrow">→</span></button>
+              <button class="challenge-card" type="button" data-challenge="drill"><span class="challenge-icon">✳</span><span><b>Clean formation</b><small>Build a balanced field picture</small></span><span class="challenge-arrow">→</span></button>
+              <button class="challenge-card" type="button" data-challenge="game"><span class="challenge-icon">⚑</span><span><b>Game-day captain</b><small>Call the right cue, right on time</small></span><span class="challenge-arrow">→</span></button>
+            </div>
+            <div class="camp-progress"><div><span>SEASON REPUTATION</span><b id="reputationValue">0 XP</b></div><div class="progress-track"><span id="reputationBar"></span></div><small>Earn reputation by playing shows and challenges.</small></div>
+            <div class="challenge-result" id="challengeResult" aria-live="polite" hidden></div>
+          </section>
+
+          <section class="side-card setlist-card">
+            <div class="card-heading compact-heading">
+              <div><p class="eyebrow">UP NEXT</p><h3>Halftime setlist</h3><small class="show-title" id="showTitleDisplay">Friday Night Lights</small></div>
+              <span class="track-count" id="trackCount">04</span>
+            </div>
+            <div class="setlist" id="setlist"></div>
+          </section>
+          <button class="button button-outline full-button" id="loadButton" type="button">Load saved show <span>↗</span></button>
+          <button class="button button-outline full-button" id="importButton" type="button">Import show file <span>↗</span></button>
+          <input id="importInput" type="file" accept="application/json,.json" hidden>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 MARCHING BAND ULTIMATE</span>
+      <span>MADE FOR THE MUSIC. BUILT FOR EVERY SCHOOL.</span>
+      <a href="https://github.com/America3/Marching-Band-Ultimate" target="_blank" rel="noopener noreferrer">OPEN SOURCE ↗</a>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Marching Band Ultimate",
+  "short_name": "Band Ultimate",
+  "description": "Build marching band shows and bring game day to life.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101812",
+  "theme_color": "#101812",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

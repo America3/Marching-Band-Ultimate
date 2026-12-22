@@ -4,6 +4,12 @@
 
 Read this before starting a session. Update it at the end of every session, including sessions that leave a bug unresolved. See [AGENTS.md](AGENTS.md).
 
+## December 22, 2026 · Marching band web game
+
+- Added a separate, static GitHub Pages game under `site/`. Its searchable bundled directory contains all 427 college programs in the game data (138 FBS, 129 FCS, 160 D2) and 13,579 high schools, while custom school names remain available. Users can edit and reorder formations on a draggable field, set school colors and band size, play halftime, call generated band cues during game day, complete Band Camp challenges, and save/import/export shows.
+- Added a Pages Actions workflow that publishes only `site/`, preserving the native iOS project and its existing build workflow. Linked the browser experience from the README.
+- This is a new web experience, not a JavaScript-to-Swift port. No Swift code, iOS assets or native save formats were changed. Node syntax and generated-directory counts passed; browser checks covered each school level, show editing and playback, game cues and clock, challenges, browser save/restore, JSON import, and mobile overflow. No iOS compiler, simulator or physical-device checks apply. The Pages deployment still requires the repository's Pages source to be set to GitHub Actions.
+
 ## Reference builds
 
 The December 17 running, defense, special teams and offense studies use public-trial `3296DF2`. The supplied Florida at Florida State recording shows a fast kickoff sequence around 13.6–14.8 seconds of part 1 and a slower example around 102–104 seconds. Both show the fielding spot, return quality and a fresh possession description. Part 2 provides more passing and defensive snaps. Use the original files privately. The timings in the blocking comments describe stationary QB medians, not guaranteed time or a measurement of those phone plays.
