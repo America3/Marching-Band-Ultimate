@@ -1,0 +1,33 @@
+id	uid	code	team	conference	division	primary	secondary	field	logo	end_zone
+0	900000	BUF	Buffalo Bills	AFC	East	00338D	C60C30	Fields/NFL/AFC/East/Buffalo Bills.png	Logos/NFL/AFC/Buffalo Bills.png	Logos/End zones/NFL/AFC/Buffalo Bills.png
+1	900001	MIA	Miami Dolphins	AFC	East	008E97	F58220	Fields/NFL/AFC/East/Miami Dolphins.png	Logos/NFL/AFC/Miami Dolphins.png	Logos/End zones/NFL/AFC/Miami Dolphins.png
+2	900002	NE	New England Patriots	AFC	East	002244	C60C30	Fields/NFL/AFC/East/New England Patriots.png	Logos/NFL/AFC/New England Patriots.png	Logos/End zones/NFL/AFC/New England Patriots.png
+3	900003	NYJ	New York Jets	AFC	East	125740	FFFFFF	Fields/NFL/AFC/East/New York Jets.png	Logos/NFL/AFC/New York Jets.png	Logos/End zones/NFL/AFC/New York Jets.png
+4	900004	DEN	Denver Broncos	AFC	West	E94D13	002244	Fields/NFL/AFC/West/Denver Broncos.png	Logos/NFL/AFC/Denver Broncos.png	Logos/End zones/NFL/AFC/Denver Broncos.png
+5	900005	KC	Kansas City Chiefs	AFC	West	C8102E	FFB81C	Fields/NFL/AFC/West/Kansas City Chiefs.png	Logos/NFL/AFC/Kansas City Chiefs.png	Logos/End zones/NFL/AFC/Kansas City Chiefs.png
+6	900006	LAC	Los Angeles Chargers	AFC	West	007BC4	FFC20E	Fields/NFL/AFC/West/Los Angeles Chargers.png	Logos/NFL/AFC/Los Angeles Chargers.png	Logos/End zones/NFL/AFC/Los Angeles Chargers.png
+7	900007	LV	Las Vegas Raiders	AFC	West	151515	A5ACAF	Fields/NFL/AFC/West/Las Vegas Raiders.png	Logos/NFL/AFC/Las Vegas Raiders.png	Logos/End zones/NFL/AFC/Las Vegas Raiders.png
+8	900008	BAL	Baltimore Ravens	AFC	North	241773	BC9428	Fields/NFL/AFC/North/Baltimore Ravens.png	Logos/NFL/AFC/Baltimore Ravens.png	Logos/End zones/NFL/AFC/Baltimore Ravens.png
+9	900009	CIN	Cincinnati Bengals	AFC	North	171717	FB4F14	Fields/NFL/AFC/North/Cincinnati Bengals.png	Logos/NFL/AFC/Cincinnati Bengals.png	Logos/End zones/NFL/AFC/Cincinnati Bengals.png
+10	900010	CLE	Cleveland Browns	AFC	North	311D00	FF3C00	Fields/NFL/AFC/North/Cleveland Browns.png	Logos/NFL/AFC/Cleveland Browns.png	Logos/End zones/NFL/AFC/Cleveland Browns.png
+11	900011	PIT	Pittsburgh Steelers	AFC	North	161616	FFB612	Fields/NFL/AFC/North/Pittsburgh Steelers.png	Logos/NFL/AFC/Pittsburgh Steelers.png	Logos/End zones/NFL/AFC/Pittsburgh Steelers.png
+12	900012	HOU	Houston Texans	AFC	South	03202F	A71930	Fields/NFL/AFC/South/Houston Texans.png	Logos/NFL/AFC/Houston Texans.png	Logos/End zones/NFL/AFC/Houston Texans.png
+13	900013	IND	Indianapolis Colts	AFC	South	002C5F	FFFFFF	Fields/NFL/AFC/South/Indianapolis Colts.png	Logos/NFL/AFC/Indianapolis Colts.png	Logos/End zones/NFL/AFC/Indianapolis Colts.png
+14	900014	JAX	Jacksonville Jaguars	AFC	South	006778	D7A22A	Fields/NFL/AFC/South/Jacksonville Jaguars.png	Logos/NFL/AFC/Jacksonville Jaguars.png	Logos/End zones/NFL/AFC/Jacksonville Jaguars.png
+15	900015	TEN	Tennessee Titans	AFC	South	0C2340	4B92DB	Fields/NFL/AFC/South/Tennessee Titans.png	Logos/NFL/AFC/Tennessee Titans.png	Logos/End zones/NFL/AFC/Tennessee Titans.png
+16	900016	DAL	Dallas Cowboys	NFC	East	002244	9CA8B8	Fields/NFL/NFC/East/Dallas Cowboys.png	Logos/NFL/NFC/Dallas Cowboys.png	Logos/End zones/NFL/NFC/Dallas Cowboys.png
+17	900017	NYG	New York Giants	NFC	East	0B2265	A71930	Fields/NFL/NFC/East/New York Giants.png	Logos/NFL/NFC/New York Giants.png	Logos/End zones/NFL/NFC/New York Giants.png
+18	900018	PHI	Philadelphia Eagles	NFC	East	004C54	A5ACAF	Fields/NFL/NFC/East/Philadelphia Eagles.png	Logos/NFL/NFC/Philadelphia Eagles.png	Logos/End zones/NFL/NFC/Philadelphia Eagles.png
+19	900019	WAS	Washington Commanders	NFC	East	5A1414	FFB612	Fields/NFL/NFC/East/Washington Commanders.png	Logos/NFL/NFC/Washington Commanders.png	Logos/End zones/NFL/NFC/Washington Commanders.png
+20	900020	ARI	Arizona Cardinals	NFC	West	97233F	181818	Fields/NFL/NFC/West/Arizona Cardinals.png	Logos/NFL/NFC/Arizona Cardinals.png	Logos/End zones/NFL/NFC/Arizona Cardinals.png
+21	900021	LAR	Los Angeles Rams	NFC	West	003594	FFD100	Fields/NFL/NFC/West/Los Angeles Rams.png	Logos/NFL/NFC/Los Angeles Rams.png	Logos/End zones/NFL/NFC/Los Angeles Rams.png
+22	900022	SF	San Francisco 49ers	NFC	West	AA0000	B3995D	Fields/NFL/NFC/West/San Francisco 49ers.png	Logos/NFL/NFC/San Francisco 49ers.png	Logos/End zones/NFL/NFC/San Francisco 49ers.png
+23	900023	SEA	Seattle Seahawks	NFC	West	002244	69BE28	Fields/NFL/NFC/West/Seattle Seahawks.png	Logos/NFL/NFC/Seattle Seahawks.png	Logos/End zones/NFL/NFC/Seattle Seahawks.png
+24	900024	CHI	Chicago Bears	NFC	North	0B162A	C83803	Fields/NFL/NFC/North/Chicago Bears.png	Logos/NFL/NFC/Chicago Bears.png	Logos/End zones/NFL/NFC/Chicago Bears.png
+25	900025	DET	Detroit Lions	NFC	North	0076B6	B0B7BC	Fields/NFL/NFC/North/Detroit Lions.png	Logos/NFL/NFC/Detroit Lions.png	Logos/End zones/NFL/NFC/Detroit Lions.png
+26	900026	GB	Green Bay Packers	NFC	North	203731	FFB612	Fields/NFL/NFC/North/Green Bay Packers.png	Logos/NFL/NFC/Green Bay Packers.png	Logos/End zones/NFL/NFC/Green Bay Packers.png
+27	900027	MIN	Minnesota Vikings	NFC	North	4F2683	FFC62F	Fields/NFL/NFC/North/Minnesota Vikings.png	Logos/NFL/NFC/Minnesota Vikings.png	Logos/End zones/NFL/NFC/Minnesota Vikings.png
+28	900028	ATL	Atlanta Falcons	NFC	South	161616	A71930	Fields/NFL/NFC/South/Atlanta Falcons.png	Logos/NFL/NFC/Atlanta Falcons.png	Logos/End zones/NFL/NFC/Atlanta Falcons.png
+29	900029	CAR	Carolina Panthers	NFC	South	101820	0085CA	Fields/NFL/NFC/South/Carolina Panthers.png	Logos/NFL/NFC/Carolina Panthers.png	Logos/End zones/NFL/NFC/Carolina Panthers.png
+30	900030	NO	New Orleans Saints	NFC	South	151515	D3BC8D	Fields/NFL/NFC/South/New Orleans Saints.png	Logos/NFL/NFC/New Orleans Saints.png	Logos/End zones/NFL/NFC/New Orleans Saints.png
+31	900031	TB	Tampa Bay Buccaneers	NFC	South	B51924	65575A	Fields/NFL/NFC/South/Tampa Bay Buccaneers.png	Logos/NFL/NFC/Tampa Bay Buccaneers.png	Logos/End zones/NFL/NFC/Tampa Bay Buccaneers.png

@@ -1,0 +1,23 @@
+name: Team or artwork correction
+description: Flag a roster, uniform, logo, field or team detail.
+title: "[Correction] "
+body:
+  - type: input
+    id: team
+    attributes:
+      label: Which team, league or screen?
+      placeholder: "Example — College, SEC, Florida, home field"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should change?
+      description: Describe the current detail and the correction. Include the season or uniform variant if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Optional reference
+      description: A public source link or a cropped screenshot you can share helps us verify the detail.

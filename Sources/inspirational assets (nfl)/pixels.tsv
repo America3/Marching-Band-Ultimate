@@ -1,0 +1,437 @@
+path	width	height	rgba_sha256
+Fields/NFL/AFC/East/Buffalo Bills.png	1300	237	d55df6b25d3177cd99dc521145bbcd94c90e350e5038013ff70c943e2bdeb866
+Fields/NFL/AFC/East/Miami Dolphins.png	1300	237	75c058c2ae5d09e3ca0d83eef391d2f778b448be4506d34a78ebe26168911b51
+Fields/NFL/AFC/East/New England Patriots.png	1300	237	ae9ac651e5b20784f1c9614e6e9f7359d7593baf0c1dce416998c9fe104b73ff
+Fields/NFL/AFC/East/New York Jets.png	1300	237	3664d41b7766e5845a016ba509ae6a38bb512ac5b097ac5706c8639fa4bfb034
+Fields/NFL/AFC/North/Baltimore Ravens.png	1300	237	eff40cc847319581917f7b5435a6476450362e297a2b08e4d069045dea7f3697
+Fields/NFL/AFC/North/Cincinnati Bengals.png	1300	237	4862738265bf8179dab5c43afa6e8d84dac7cdc13923db4759b7bcaf53e809f3
+Fields/NFL/AFC/North/Cleveland Browns.png	1300	237	2d7ffe80a72e5eedf88721b6f3c91216debdd45366d043f7f22601e55d4c658f
+Fields/NFL/AFC/North/Pittsburgh Steelers.png	1300	237	9789f2320fd2968b77e166940d7ef33a4a043e2157e0660b3282b81bd3ba39fc
+Fields/NFL/AFC/South/Houston Texans.png	1300	237	d6cf0879835f8ede8faee5d7e19397a09602e8918d66b8c3dc0fad9c439a988f
+Fields/NFL/AFC/South/Indianapolis Colts.png	1300	237	5d9084c96031ee0fd50d2a37c85fb7f984d157755a6ed6384f502c9a2a95b146
+Fields/NFL/AFC/South/Jacksonville Jaguars.png	1300	237	19a0545afe59486a8be23818f7e7152a6e4a67b18fae5c740efda8d835281e05
+Fields/NFL/AFC/South/Tennessee Titans.png	1300	237	b22c109e0f5bb01e65c8f315ba23593b918e706147061154c54bd45712e8b26c
+Fields/NFL/AFC/West/Denver Broncos.png	1300	237	b4672f332aa1a817be0d855297fea2c31f94db0235daaf3261cbf7cb8fe006d9
+Fields/NFL/AFC/West/Kansas City Chiefs.png	1300	237	d704f9feff47c8eb730cc722ce357db9ac5ea2c987f0e96515962e21f759e1ad
+Fields/NFL/AFC/West/Las Vegas Raiders.png	1300	237	541068283f53fa0c27c762114ab698b6ad79e39d6623a0152e69a426e41420de
+Fields/NFL/AFC/West/Los Angeles Chargers.png	1300	237	d09a607a29fa4960082b4945b395917d3d8468d650e97df0c99bf5d9c72c1e07
+Fields/NFL/NFC/East/Dallas Cowboys.png	1300	237	e36276abeb1448f2bade06837f6e543c87396c145a9297dc7ccbb28f63aa179c
+Fields/NFL/NFC/East/New York Giants.png	1300	237	c9ffb1b2bc4e15b45e12214fb4d3e103afc785b5851f5dd2784933761b7372ae
+Fields/NFL/NFC/East/Philadelphia Eagles.png	1300	237	10c3bbb549b4f97c66daa8785821eab94dbf4e8517eec2287e7bd5986b7d5236
+Fields/NFL/NFC/East/Washington Commanders.png	1300	237	646bfc5e2bca2a6d6fd47d8c8e83a9d387ca183d068c95b1ec0b95f90b179216
+Fields/NFL/NFC/North/Chicago Bears.png	1300	237	5de179a524fb0664bd70034d004cf2485ee69151abf49ec087d543723e6f087d
+Fields/NFL/NFC/North/Detroit Lions.png	1300	237	3735b339c1b51e1d40f7182eac3d70ddb04be0abf509bd597ff73e46565c77bf
+Fields/NFL/NFC/North/Green Bay Packers.png	1300	237	490c7178f1d16e78d8f3505785e2b1bc0a6ee37c7a93a15bcb97d4b515c9fd7c
+Fields/NFL/NFC/North/Minnesota Vikings.png	1300	237	30187e02c4206181c4e237719b3a8dc16e72462253da6ba32cf8782f14400e28
+Fields/NFL/NFC/South/Atlanta Falcons.png	1300	237	fc04654df91917a22ac4048447891388b57b5354ae8bada9bc10c9b508ce6b1a
+Fields/NFL/NFC/South/Carolina Panthers.png	1300	237	212a898a781419adcddd8cac8437eb6663b9992aaf2987acf0f47fdad9962bce
+Fields/NFL/NFC/South/New Orleans Saints.png	1300	237	4d4b4399d02ce665bda3a18449d4e0c6b38a7df24767145bc6c9fafe61889aaa
+Fields/NFL/NFC/South/Tampa Bay Buccaneers.png	1300	237	5436d4c00528e33cb05034444a49501fdd8a1a9d7cba3b6e904f95b1ce9b0403
+Fields/NFL/NFC/West/Arizona Cardinals.png	1300	237	469003f48140f231ff3b0b8361b8b54f5265f314e2f7c97eb979663031d5d336
+Fields/NFL/NFC/West/Los Angeles Rams.png	1300	237	ce3f3f84cb893890b057f0f03af4f4ef4588a20997c296f4e5038e7170966cd6
+Fields/NFL/NFC/West/San Francisco 49ers.png	1300	237	a6918a5350335ea171250a914d3abfb8c1da59fae2b0bf6da9de556ab9af8d84
+Fields/NFL/NFC/West/Seattle Seahawks.png	1300	237	3c6db996f5c1a2639f7f7aba265959d1dce653f5db0800df4ef428fb081c9868
+Fields/Shared/NFL.png	1300	237	9eac42f8391a4258c073f2c55008685e58ea2de948292a814a26d9447487b644
+Fields/rain_overlay.png	1300	237	2051f32898d6a9ab6b6f458fc91f6620eb2c060f23d8b922ce9e07a069fa33e8
+Fields/snow_overlay.png	1300	237	28ed798b6527cc1f142726316bad812340d4d28be98af58e6964d36c2d3a5583
+Interface/Playoffs/AFC_Championship.png	107	61	63da9db6d999535d6c7a4652f1e396c7b66054e9025b8bb13cc805891d521532
+Interface/Playoffs/NFC_Championship.png	107	61	31e2d2a5fa88e21437cf4ad03762a6d63f6bee23990a75183ae7bf0236488b8c
+Interface/Playoffs/Playoffs.png	72	52	fbafde80a70fdfb109ed069f9e1fb4a9206286e67998d2650fb681ee7cd43fb7
+Interface/Playoffs/Super_Bowl.png	107	62	1961035da9b68f11cd4d146d82f7717ffcffa38d3af7b8bdb91acd2519ad5e86
+Interface/Playoffs/Wild_Card.png	79	52	7f963f20f2565eff2bffc3bfcb713d97eb5c16928db80ba1bf97aa170e8a72bb
+Logos/End zones/NFL/AFC/Baltimore Ravens.png	100	169	ee2722f31b0352ba7d306b65c2e7cc6e9f7b5f4a62bf48c042783c086669817d
+Logos/End zones/NFL/AFC/Buffalo Bills.png	100	169	abb28d6889f673ab637920ce039d04860daff30c0f1d4a6bfac912354bcd8217
+Logos/End zones/NFL/AFC/Cincinnati Bengals.png	100	169	a541076fbd4b9cb704881c3d39216d6e6d7bfd7de9642e0b753d11c4be55041a
+Logos/End zones/NFL/AFC/Cleveland Browns.png	100	169	7df08ab5be1a9503cce15687331487db599ac0c39378ac48f9c9c710cb6802dd
+Logos/End zones/NFL/AFC/Denver Broncos.png	100	169	f71fdf91bc3cf85d2437476e0146f85a55089157e8fff2cd1d84fc4e805a5853
+Logos/End zones/NFL/AFC/Houston Texans.png	100	169	1ec28c0e7a4a535e0eb7191e4516cf13402533d151a155c279b9180e2a329ee2
+Logos/End zones/NFL/AFC/Indianapolis Colts.png	100	169	82b47c03a2aadcf46d8ec150870801ec32045a10f2891e5ef3f1ae1086753411
+Logos/End zones/NFL/AFC/Jacksonville Jaguars.png	100	169	785048e3a1901a03e8056e33372cea703a41f61dc8fa5dcce213394f68035c18
+Logos/End zones/NFL/AFC/Kansas City Chiefs.png	100	169	25eb94f1c462556aa05e7f7806cad4f5ddd6fb2592d79dab4d78f9ad96e92b91
+Logos/End zones/NFL/AFC/Las Vegas Raiders.png	100	169	4928ce8bd52c21081f27cbcb914eba7fb8d35ef3374d913eb6fbf416fd0b7980
+Logos/End zones/NFL/AFC/Los Angeles Chargers.png	100	169	fd8e2b9775eab206945780453b7a63f2ea9354a5d6fe168f4e833df8ded1f89b
+Logos/End zones/NFL/AFC/Miami Dolphins.png	100	169	6edf73ef98e8af761876a1831f23fa5b83579723a05f72811cf9ee7f1b617967
+Logos/End zones/NFL/AFC/New England Patriots.png	100	169	9d67d252f7e6f30a1a964ec1617073f7d320f536e338baa968d1a38578f0ef03
+Logos/End zones/NFL/AFC/New York Jets.png	100	169	b37cf07d52256cd1d1c60c26a451455bd077871480110423ba18d3b591388f45
+Logos/End zones/NFL/AFC/Pittsburgh Steelers.png	100	169	a335dc9c3178ef658e3269a0bb56434ce149807518b42fc9d867540b5e3aacb2
+Logos/End zones/NFL/AFC/Tennessee Titans.png	100	169	e8b5d25ed5bb5603401d71fc0c205ce5f318c44b644a07caac59fbab8eaaf4db
+Logos/End zones/NFL/NFC/Arizona Cardinals.png	100	169	62877f0b01905cd54b8e95538f257635148c829df23154f691dfc2ebddbd49c7
+Logos/End zones/NFL/NFC/Atlanta Falcons.png	100	169	6bc6cc8edfef437cebc0c58e4c08392cfd0fe7877febb24977573b5ad8c29a8c
+Logos/End zones/NFL/NFC/Carolina Panthers.png	100	169	35b9969bed87750fcff49a757fd5bcd7bd66f46a4239d3a6d4a26ca5d661f067
+Logos/End zones/NFL/NFC/Chicago Bears.png	100	169	51f6cd29969d9da7a7c3f90fa1dcaa7e47553e932d81937ae1a108573e504086
+Logos/End zones/NFL/NFC/Dallas Cowboys.png	100	169	388da64c973c0b15620b5e1c74e02d1e2e5108d9242ad012084ce2c1e05020a3
+Logos/End zones/NFL/NFC/Detroit Lions.png	100	169	e2373fe9c94ec4ef101d9eb018cf72dd5381bcfe675f65b1463a3ee7f0767b3b
+Logos/End zones/NFL/NFC/Green Bay Packers.png	100	169	51e3e46aefbef2a04acacaa5d3a6e35ec3134e825afe8140137476be9da0c21d
+Logos/End zones/NFL/NFC/Los Angeles Rams.png	100	169	a2b620c28569cce6d653b2e5a3488eaf0811be8e37fd492d6f7f88f59075d537
+Logos/End zones/NFL/NFC/Minnesota Vikings.png	100	169	fc078bc6a3ddbf9c6b84105c7aa55eb75357c2da5950c91e1624652b0be83244
+Logos/End zones/NFL/NFC/New Orleans Saints.png	100	169	f7cc2fcfd1ebae71e504b9461e471297a5e22d4d15f8256120318484de541319
+Logos/End zones/NFL/NFC/New York Giants.png	100	169	c9f077db1d5ded4fbfd974a738064c0e930f82254375b122c9eb4ebe68642581
+Logos/End zones/NFL/NFC/Philadelphia Eagles.png	100	169	a29b13535dcd59f715a37329d122ce91bd2c93f2bfe8b8d2445ee5b4870d1a52
+Logos/End zones/NFL/NFC/San Francisco 49ers.png	100	169	86ea5107ae61bb3e3adba06cd0fa8fd2dcb7d8229137832b8621a0f378fecff1
+Logos/End zones/NFL/NFC/Seattle Seahawks.png	100	169	73deb101c929af0b7cc65c795370651fc9496b76ec7fb2bbc7b852419326e278
+Logos/End zones/NFL/NFC/Tampa Bay Buccaneers.png	100	169	03b8e036140a2e81130314260aa0f7001207a3271a163101d6111f456368327e
+Logos/End zones/NFL/NFC/Washington Commanders.png	100	169	9113b8f67cd8e6f5c49242233352ac15c224fbd68873b0de963ac4870777ec90
+Logos/Midfield/AFC.png	96	96	2e91542686bcd0d5efbedb90b4862131b75dd1a0096b2768122043a264b5a0c4
+Logos/Midfield/NFC.png	96	96	a2591dc91bf1780d84dc271fe6c9406d966a917ac0a69cfebf402bc18ccba47f
+Logos/Midfield/NFL.png	96	96	afdfa5ddb309ce67f6381292712e2cddcdceaf853284236c2788689949396532
+Logos/NFL/AFC/Baltimore Ravens.png	96	96	a284dd1e6e1309b6efe121c17e60799cb0e7838df5588e2d596ecc89e04d4945
+Logos/NFL/AFC/Buffalo Bills.png	96	96	9795db93e990d7762d1b0b4e54ff61086e1a030e173a581b5962551e5bc20771
+Logos/NFL/AFC/Cincinnati Bengals.png	96	96	be1508bf682c5df22f9cb8c4fd6fd95264bacaf00247d0532ca3e69062bede45
+Logos/NFL/AFC/Cleveland Browns.png	96	96	975efd11f5e59285ecdb5a38d2ecf83168aa8b1ae4b80fcc1e232e2e7059adee
+Logos/NFL/AFC/Denver Broncos.png	96	96	9d218fb41edc55abdbee63507597fc7bcd9542d47cd6b576a0b4529f16662a27
+Logos/NFL/AFC/Houston Texans.png	96	96	86d9bdaad0664a06dffaf66d206aae0884bb148ff96e0ca0e58e4bffe27ef70a
+Logos/NFL/AFC/Indianapolis Colts.png	96	96	c8816c8649a0353123def9615dc373c95d7fe4ae81722328f17012d0e5e149a4
+Logos/NFL/AFC/Jacksonville Jaguars.png	96	96	1c31b68b0f56892516da85286d3c40acde00a492905074fbefae6cc173dd2208
+Logos/NFL/AFC/Kansas City Chiefs.png	96	96	6a45059c9c84bce1c224255af6f7fefbff29f9dff9216e0a029170b313795388
+Logos/NFL/AFC/Las Vegas Raiders.png	96	96	923092f9e1e01b01e105a1f5092b93be0f313ef6f2944cd65291902f6bbb5591
+Logos/NFL/AFC/Los Angeles Chargers.png	96	96	4df4b080e1f7c9b3c84907e0893fa32ca81b15284362a1a64435a42adf604a52
+Logos/NFL/AFC/Miami Dolphins.png	96	96	e9b09fff58d85635271af07a88d1454432728b2abf4f81459ebe5b0eaa294c6e
+Logos/NFL/AFC/New England Patriots.png	96	96	0af83a95c090917bd08b8ed571b68f1079c8b10193ec4034fffc97efa9a00f91
+Logos/NFL/AFC/New York Jets.png	96	96	cfb8dbf9d35d85b75d943b09ed769920bfc3f3331a01c2447a9c8a0a0003cfad
+Logos/NFL/AFC/Pittsburgh Steelers.png	96	96	fb83999551371bdd2798194ff2867a15bf6b2292556893a5122f42fe44b76fa8
+Logos/NFL/AFC/Tennessee Titans.png	96	96	4119397fe321b7a8c6f34aaf8ba6a1ef668abfc95e580f2b1504cc195d42eb78
+Logos/NFL/NFC/Arizona Cardinals.png	96	96	3f076e094da53dabe9bdce0285dbead60c8d72ed286f57535593556e01695c2f
+Logos/NFL/NFC/Atlanta Falcons.png	96	96	8d58ff5ea27ea5c010b0ab746d4f837cb6970fe4473e601670fca13ea3b8bde5
+Logos/NFL/NFC/Carolina Panthers.png	96	96	6aef82f954b2a835f9ffa223ce0610b1173dcfe89a9be98a761b5a411c8be92b
+Logos/NFL/NFC/Chicago Bears.png	96	96	886188eabf31455218d59ada17fc961d720004e418b59f620f40727300e06ca7
+Logos/NFL/NFC/Dallas Cowboys.png	96	96	ed0accf0b305c3e988dd6326896aa9b1ef7e051a1eeace9c269d9d606e13a714
+Logos/NFL/NFC/Detroit Lions.png	96	96	28ce37d85b9de0190be63a91a5bcbbd408f360c54f86d437d01e851af502d2a8
+Logos/NFL/NFC/Green Bay Packers.png	96	96	8fd78b2a99399bfbbdd4b90c1a4c7d1a80420b0d47a830f3fe72a159fe0305f6
+Logos/NFL/NFC/Los Angeles Rams.png	96	96	a859892b8e1814d6579f0720993f51f41a7c4d66b7386e49214e273e455c068d
+Logos/NFL/NFC/Minnesota Vikings.png	96	96	fd301432ecb9909924502e9eb361fe50be4b074a1cd7f0c67cd3a8ed026157a5
+Logos/NFL/NFC/New Orleans Saints.png	96	96	4cf1df72cc5c1de815d36b662dc50ac4817c178e0b619fbd3ba72bfefd7486b0
+Logos/NFL/NFC/New York Giants.png	96	96	a00ef2dc8b369fdb0f5d8e6088e3adcf55e19b7c5771e7c5209ce4259c527b26
+Logos/NFL/NFC/Philadelphia Eagles.png	96	96	b9713107668e1787282473640e82c08e6c1aa379389d3d430ee7a116a703afbc
+Logos/NFL/NFC/San Francisco 49ers.png	96	96	f5fcc3efcd44db2d6baebf617eaed145f161682b157aaa836ebfa58c418eab2c
+Logos/NFL/NFC/Seattle Seahawks.png	96	96	68a7ac3e1da31b8b39e80f4856d0015b5ad8993a0867d86536938541c8b32447
+Logos/NFL/NFC/Tampa Bay Buccaneers.png	96	96	e6714d92d562297a0fd81e823ab0823804733157168c594140b2f7469f2e1e37
+Logos/NFL/NFC/Washington Commanders.png	96	96	7e2d8d748f05863ed0c95a4f2cf207cfbcb17cbb970088c9b5c327ff12ee5326
+Scoreboards/CBS/backing.png	395	50	0f15154fa48a3099bee678da74085707b5d09a5a34c5be42a0f193ced1ec61f4
+Scoreboards/CBS/cbs.png	395	50	d3f3b4985e9e2f0bd1cc0075a9f485de431bdd0f69dbace6996ada0fd5601d97
+Scoreboards/CBS/colors.png	395	50	c2a3f337cc99143da630ed3aa717fc45d958369b112f65ad4e2de7b7e2bbac27
+Scoreboards/CBS/overlay.png	395	50	dd4276214a908fdb94a5cbcdfc75a1c4dc74aa018f57094065b87ae2b434c604
+Scoreboards/NFL/ESPN/Overlay.png	1078	115	340c36eacb3065801fcc3e5876b48572844b041c0488f962dc757c65ac1178be
+Scoreboards/NFL/ESPN/awayarrow.png	1078	115	8d38f1f7921ff8cd9fb112c4da8a04b5887ef512332cf3bfe4e5a73995e93965
+Scoreboards/NFL/ESPN/backing.png	1078	115	e7484d125fd49ad45cc8d7e3baf92cb58a865a26c3c0323445c752d7bcfd5c44
+Scoreboards/NFL/ESPN/colors.png	1078	115	43df322219c4c0cb584e60920a657db707a3ca61060d9cb1b99578625c98a391
+Scoreboards/NFL/ESPN/homearrow.png	1078	115	37dae62cdbbc2f80767195d7b35246eb6df11146bb08c1fb18dc3d07e31c97c9
+Scoreboards/NFL/Rendered/CBS/Away possession/ARI at LAR.png	664	84	6e7460b51ef329e192fdaf64e36f7ad79a8bc4d7a1f667007e3d26475f2b9e13
+Scoreboards/NFL/Rendered/CBS/Away possession/ATL at CAR.png	664	84	499f77aaedd53eebaec870656d46c39e60e5bb66e731d7242a107853ae67b007
+Scoreboards/NFL/Rendered/CBS/Away possession/BAL at CIN.png	664	84	8ff5bb152c07b6631f648e2df4f7bf335aafc2572e87792790424faf5354f53d
+Scoreboards/NFL/Rendered/CBS/Away possession/BUF at DEN.png	664	84	28c03bbcf985a9dcbcea3f6b3584b85f6800a8b1ba627155f8802f8cff858ef1
+Scoreboards/NFL/Rendered/CBS/Away possession/CAR at ATL.png	664	84	fd34519bbcfdbe1b9463283a4cfe1a1fb07185b08f4d845b512b59516881db7e
+Scoreboards/NFL/Rendered/CBS/Away possession/CHI at DET.png	664	84	49aced0a90d3afc990187954c86641d6639c438b6e74ffe94ae7833782e38ed6
+Scoreboards/NFL/Rendered/CBS/Away possession/CIN at BAL.png	664	84	7582dc9cd39d2fcafbdee7482570ce15d741bacaf46143e907976b44b88aef91
+Scoreboards/NFL/Rendered/CBS/Away possession/CLE at MIN.png	664	84	c0a15278b78e042451609fce4ec6b51477db33261a696611f5db6b5993b98cf0
+Scoreboards/NFL/Rendered/CBS/Away possession/DAL at NYG.png	664	84	75d34a54a7053ac214561a4668b46f62baac7271c5c80db03157451cd43ca3c9
+Scoreboards/NFL/Rendered/CBS/Away possession/DEN at KC.png	664	84	2143ceaa9d35e9540b01d0e269098387fb119d067aab488fde415ceceb8a8aa5
+Scoreboards/NFL/Rendered/CBS/Away possession/DET at CHI.png	664	84	0b4ab4274dc28872546fca76d7204fb6694999a92ea64db6afca53af0ed18fbe
+Scoreboards/NFL/Rendered/CBS/Away possession/GB at PIT.png	664	84	22efc5e6e54ce96b04a55c96a48fc450dfdd9a01f7fe6705122dec2abc8975c1
+Scoreboards/NFL/Rendered/CBS/Away possession/HOU at IND.png	664	84	23c6f4420b296ac6035ba398e54364ce8eb050f064bf182098afc5a4b0983d6c
+Scoreboards/NFL/Rendered/CBS/Away possession/IND at HOU.png	664	84	0860a47b368b60a9c9cd997a845e1873a85af8bc03519db51c4f764971830098
+Scoreboards/NFL/Rendered/CBS/Away possession/JAX at TEN.png	664	84	092525ae757a5dd98d7c8159b8d1a74b48ab9423781640e55c42ada9d25f0b52
+Scoreboards/NFL/Rendered/CBS/Away possession/KC at MIA.png	664	84	358c8334790a4bbecb8a4c68726856f292f90659c564cf5fd21a8b9650c2eb24
+Scoreboards/NFL/Rendered/CBS/Away possession/LAC at LV.png	664	84	8ea58d750878dc4ab9a5501f707867ed5a36d8fb9679fbf631a0cb1776f3e444
+Scoreboards/NFL/Rendered/CBS/Away possession/LAR at ARI.png	664	84	a1955bd4e4e7a6ea83d582f917f0e356242ca9dab06cff31c98432d055ab4d1e
+Scoreboards/NFL/Rendered/CBS/Away possession/LV at LAC.png	664	84	ded699802aac7e4924f2530fafa9b064bc2902b3eee4fdd8fd38f58a0a97d90b
+Scoreboards/NFL/Rendered/CBS/Away possession/MIA at BUF.png	664	84	326e24f6d03ac6a2d8d07322bcc5fdcff9af1f214c0a795670a9c1aacbaf3b71
+Scoreboards/NFL/Rendered/CBS/Away possession/MIN at GB.png	664	84	b35eaefc71beb1829d3fa54d0cf035684852e22f720c7214c3e7e907605d0659
+Scoreboards/NFL/Rendered/CBS/Away possession/NE at NYJ.png	664	84	3e9befedb86a30550ec56b378f17ac78b9d14076aa19cf7227c8cf89c3ad2c4d
+Scoreboards/NFL/Rendered/CBS/Away possession/NO at TB.png	664	84	cb65ddcef96fe138fad4b1a871760e832e8b6d30da73818a461d9d457a8761f5
+Scoreboards/NFL/Rendered/CBS/Away possession/NYG at DAL.png	664	84	c572772467b88f258ac73885fa3b1065b8ad65e16eee0384ff0fcf0efb30144f
+Scoreboards/NFL/Rendered/CBS/Away possession/NYJ at NE.png	664	84	a78a2e217066f916dbacb6e3779a178d1df72acdd040d1f2f9a4390fb7d2c784
+Scoreboards/NFL/Rendered/CBS/Away possession/PHI at WAS.png	664	84	84db09fd587980eab63e4b21a0f7f08bed4996c9e8a66c6839a873e0a636c246
+Scoreboards/NFL/Rendered/CBS/Away possession/PIT at CLE.png	664	84	4c680f1b2e867b86ae48621c8802e4e2f8a87956f000f6d283d82da0a492d50c
+Scoreboards/NFL/Rendered/CBS/Away possession/SEA at SF.png	664	84	53b2d2d8b68accaacb3b509fc0bce9250b61bc6caadb196fbbce4a7b189e7344
+Scoreboards/NFL/Rendered/CBS/Away possession/SF at SEA.png	664	84	e4f4e46fc52595f2b51fd8327ff69367a797dbe40fe5a15296ce00cae33a84a0
+Scoreboards/NFL/Rendered/CBS/Away possession/TB at NO.png	664	84	fb0fee5b5d0bd0ec810fc1b3db4d63f6e18efbf18fd89545201a84180c71f1e7
+Scoreboards/NFL/Rendered/CBS/Away possession/TEN at JAX.png	664	84	9119daf7dc11a8bbc134c10ce5b12fdbda84935b646395bd94110c774347889e
+Scoreboards/NFL/Rendered/CBS/Away possession/WAS at PHI.png	664	84	655e67efea35f626736dc523defd3f6aace1f407491eef3d0092717e66bd957b
+Scoreboards/NFL/Rendered/CBS/Home possession/ARI at LAR.png	664	84	fa975d3de839b34c45f6864fbbfbbcaa3253082f7436e5a557320c2b195ad206
+Scoreboards/NFL/Rendered/CBS/Home possession/ATL at CAR.png	664	84	dc3f199eeb59c3e591d35c0eadfa00d13dee4c53cd6ebf28b1bfa4b259f6f58b
+Scoreboards/NFL/Rendered/CBS/Home possession/BAL at CIN.png	664	84	32b00cffa75f5d02d4ea24456a2e6aaf30146e83a67b4ea8d6a5ccf35e98e396
+Scoreboards/NFL/Rendered/CBS/Home possession/BUF at DEN.png	664	84	6d498ffdfef871336ea7a1a96934853bd5d7b4efdec0327b7dbdc4d5a8423174
+Scoreboards/NFL/Rendered/CBS/Home possession/CAR at ATL.png	664	84	341544f52bb55b48c5f6db78128b570162e0ba6b74658ca235bc188a79421eda
+Scoreboards/NFL/Rendered/CBS/Home possession/CHI at DET.png	664	84	fce9c692ee0017791f9c35352c40538a0945c0f3e2530b4543bb4faabdd17f7a
+Scoreboards/NFL/Rendered/CBS/Home possession/CIN at BAL.png	664	84	098b14efa964a9177a4edd26eb411d6a71b48e9428fd057585cbcee865e12b79
+Scoreboards/NFL/Rendered/CBS/Home possession/CLE at MIN.png	664	84	d55c327c983318d85d10962ceac4ae8acd0c4439f3876ea12ee8c86d1f858ce5
+Scoreboards/NFL/Rendered/CBS/Home possession/DAL at NYG.png	664	84	d7c438197485bee017c0e2e6b742b8e0dee599a79b914877cff143bcb74e0635
+Scoreboards/NFL/Rendered/CBS/Home possession/DEN at KC.png	664	84	a9228cd6f8497cad15b4b08516b6f41d5e27961cf48ae02bf7b466f868e8923a
+Scoreboards/NFL/Rendered/CBS/Home possession/DET at CHI.png	664	84	f215f7649ee9093e5320714bdfd2e9808cda7eabe272fdaf3f2ed4299de94782
+Scoreboards/NFL/Rendered/CBS/Home possession/GB at PIT.png	664	84	90d7cec00effd222d20393e1181f43f20039173bc4f6ef71630bb2c64b1f0763
+Scoreboards/NFL/Rendered/CBS/Home possession/HOU at IND.png	664	84	9635e67d92eb31c531e036d399f4cdc1a1a345913bafd76e148473cccfba871b
+Scoreboards/NFL/Rendered/CBS/Home possession/IND at HOU.png	664	84	2c1d2541dfc8c76ae8c4723b180cef6db4a7e102d5d859f8e4e8da76b74d913b
+Scoreboards/NFL/Rendered/CBS/Home possession/JAX at TEN.png	664	84	2eed28698fa62d53b570f2591fb260366706ae1c2a94dbc903db322bfe686508
+Scoreboards/NFL/Rendered/CBS/Home possession/KC at MIA.png	664	84	48abc8cde0d1c98f8846908e680106fdc12c2d0d853eff7896111e8df79fd6e9
+Scoreboards/NFL/Rendered/CBS/Home possession/LAC at LV.png	664	84	4cd35032da7bea2cb457df90293690d16af760217e7f4de0cb5f7be949019fed
+Scoreboards/NFL/Rendered/CBS/Home possession/LAR at ARI.png	664	84	eee80d24bbc0998fbbc9439b919cc629b5a86d9c25c392282e307991095a8181
+Scoreboards/NFL/Rendered/CBS/Home possession/LV at LAC.png	664	84	35c716ad4ba7aeb7e7db0bfd624bb55d81d137672694cb9d1c80139494eb2ba8
+Scoreboards/NFL/Rendered/CBS/Home possession/MIA at BUF.png	664	84	2e2000bc2fb98d4d69ae21a8832d00200312efdbea18d6f061c917c9853554d7
+Scoreboards/NFL/Rendered/CBS/Home possession/MIN at GB.png	664	84	b3333b13e8e9c904be420fd1b069905ede471cb43f88f60ae888f64218cc8558
+Scoreboards/NFL/Rendered/CBS/Home possession/NE at NYJ.png	664	84	04433de5c4525c6d2ec95b54d6002da96b71a3e02aa5a9a8cd9a08304dd70887
+Scoreboards/NFL/Rendered/CBS/Home possession/NO at TB.png	664	84	9ef9b4118b22c94c7898cdd9c22c6add901336df6fd3785e9720b35f705c2275
+Scoreboards/NFL/Rendered/CBS/Home possession/NYG at DAL.png	664	84	7827eead216aca270b67723ee337376ec55c1831d3b75d8331d78e668adde645
+Scoreboards/NFL/Rendered/CBS/Home possession/NYJ at NE.png	664	84	c3b0e6b4bc138b734284daf5c4522c1470ed46f708025af14d5e27eb9534d276
+Scoreboards/NFL/Rendered/CBS/Home possession/PHI at WAS.png	664	84	b2a2083240111f5d7d17e42cd00bc0a1b41feec88bc168a6d35d65471f4ca313
+Scoreboards/NFL/Rendered/CBS/Home possession/PIT at CLE.png	664	84	25a0797f6651c0b6c35f1a0fa9a6755bc5f7eda9b48a141392cbd7c0aaedf639
+Scoreboards/NFL/Rendered/CBS/Home possession/SEA at SF.png	664	84	bd83bddf781caca48d23a05aa920ee6f1cd2376ce23f8879f05bca14be6919f9
+Scoreboards/NFL/Rendered/CBS/Home possession/SF at SEA.png	664	84	90ac5c512800a9e2409b56918d79b6bda280306829c195c484cd114c03210f93
+Scoreboards/NFL/Rendered/CBS/Home possession/TB at NO.png	664	84	4b7a2fa8223da4c161cef0267f95818ce23d826c04f934187a13eb834122d7c9
+Scoreboards/NFL/Rendered/CBS/Home possession/TEN at JAX.png	664	84	1ee44c60007ecd886f9c8b16b677c9324742e5c1eda1c9cef2272fb1b333c4cd
+Scoreboards/NFL/Rendered/CBS/Home possession/WAS at PHI.png	664	84	cbce8478fd37a73333d3cf4545121a7c671b1ae2c8c470de100ab1928d7b7fc2
+Scoreboards/NFL/Rendered/CBS/Kickoff/ARI at LAR.png	664	84	6fb71f0c5736a750027f4ca610ebc445d38df5a44e2f71e90f5af3fa53160c8f
+Scoreboards/NFL/Rendered/CBS/Kickoff/ATL at CAR.png	664	84	67ec7aa01736467eb1f331938e86484de39d44fc8d6e9099e103e5607c04b242
+Scoreboards/NFL/Rendered/CBS/Kickoff/BAL at CIN.png	664	84	191b502faf663eef582c20c91363d7c5a3520ba1408ef394b05a2bb5d1ef3157
+Scoreboards/NFL/Rendered/CBS/Kickoff/BUF at DEN.png	664	84	9f58ec802dbdc7133e62a30caa05d9f970da59ac7a8f6bb99d8fdc539b7d3421
+Scoreboards/NFL/Rendered/CBS/Kickoff/CAR at ATL.png	664	84	2438dc50bc07f5a3aefe697508eca36a81b2cd655da666e959d6e02c18f2aef1
+Scoreboards/NFL/Rendered/CBS/Kickoff/CHI at DET.png	664	84	d2cbebb07a87a38d34c021fcd0a7a1667ab0883d8e7f17b3c9b9bccd8a461be3
+Scoreboards/NFL/Rendered/CBS/Kickoff/CIN at BAL.png	664	84	54f99c8dd42e94fd71bb96af7da72cf920dd0adda89e6837948e90323c1c5ddd
+Scoreboards/NFL/Rendered/CBS/Kickoff/CLE at MIN.png	664	84	1a3393f445de1b98b1995c2f68541682db12228b05fd74bab023638948b1994f
+Scoreboards/NFL/Rendered/CBS/Kickoff/DAL at NYG.png	664	84	705cfdabdac19759c0af90c2212ab74c9b3f5bdb4cfd8c21bd7ad60a44e31dc0
+Scoreboards/NFL/Rendered/CBS/Kickoff/DEN at KC.png	664	84	02b5a738e9a1b6cc8546ffb5ea7fa08ad0f23ad1e0334e7f3e8cbd31c380950c
+Scoreboards/NFL/Rendered/CBS/Kickoff/DET at CHI.png	664	84	bce10f7d44f8d53840ef55869bd5a31b7073d3730aa6cdc6ad7a57bc51904f4d
+Scoreboards/NFL/Rendered/CBS/Kickoff/GB at PIT.png	664	84	9467b1fc12fe799b56e69034c0fd571c7bb1e23867c5c1bd8e4580598fd13f3f
+Scoreboards/NFL/Rendered/CBS/Kickoff/HOU at IND.png	664	84	2e7e3003eff5d93db4d628d3773bb4f494499647b3ba078f9a570ba9cfa29c49
+Scoreboards/NFL/Rendered/CBS/Kickoff/IND at HOU.png	664	84	44c6798afdc127c2285d8b62974d2dcc9f0ee564cbfae3c9c511da2ef21dc084
+Scoreboards/NFL/Rendered/CBS/Kickoff/JAX at TEN.png	664	84	53cc6d5f4417f739778c148b2462ee352c8b02693482930f685522dbd37a2d17
+Scoreboards/NFL/Rendered/CBS/Kickoff/KC at MIA.png	664	84	157e2991b4c4cd98b5de4c82362ccdca9c9facfea990a4d4cd43f03a19ac56db
+Scoreboards/NFL/Rendered/CBS/Kickoff/LAC at LV.png	664	84	c2279cdeaa593a23ba64682d8635e6e45e71a832e11cfb6f76be300a4fb635a5
+Scoreboards/NFL/Rendered/CBS/Kickoff/LAR at ARI.png	664	84	562a20725d8289e890425aabff50f6c220ae6676c0a66bd8894cd179fe77f348
+Scoreboards/NFL/Rendered/CBS/Kickoff/LV at LAC.png	664	84	1f45f094dfda6e5b1a2b850d7887720af50def688e9dfbe52e0db9e3ecd34574
+Scoreboards/NFL/Rendered/CBS/Kickoff/MIA at BUF.png	664	84	7628de8c864ba56e77f9d8c5dd75c58ee5147c48c172ff5336292b63860da23f
+Scoreboards/NFL/Rendered/CBS/Kickoff/MIN at GB.png	664	84	5d3a3589fb831b1940d4bd130fb1b72166a2d64450655c57ef27f439229fec5d
+Scoreboards/NFL/Rendered/CBS/Kickoff/NE at NYJ.png	664	84	f67b6356b4594e18ffb89f8bc4f080e388fd0cf97b5d882f8ef26d8040ddd755
+Scoreboards/NFL/Rendered/CBS/Kickoff/NO at TB.png	664	84	9e6eff62565f02b65782925f8af6ae0a496017d01daeaa7c3c0280f0bc0c94b7
+Scoreboards/NFL/Rendered/CBS/Kickoff/NYG at DAL.png	664	84	bf7ce01000cbfde377f14ef76161ea59dbb04b27f9c17e084898f3a8cb92c09d
+Scoreboards/NFL/Rendered/CBS/Kickoff/NYJ at NE.png	664	84	0d2e252ca50fce71d2a65d59d51d9c8d4643fdfcce97eeb28ac2d3ae76176f6a
+Scoreboards/NFL/Rendered/CBS/Kickoff/PHI at WAS.png	664	84	2dbd301fcb82dd060f1a0ca50edbf75edcd3ea4852e4c800d1b74513af345d19
+Scoreboards/NFL/Rendered/CBS/Kickoff/PIT at CLE.png	664	84	0fdd16abc66a7269480e622a8413ab83874276a818228dbfa2233234685e011b
+Scoreboards/NFL/Rendered/CBS/Kickoff/SEA at SF.png	664	84	82eee33452ee89c28b44da34f6b7ee29f9ee21e585107b89d7def7d0f0d568c2
+Scoreboards/NFL/Rendered/CBS/Kickoff/SF at SEA.png	664	84	86a31432290a5f7ff866974c7388dc093170831bc34db5f59b828a32fc4ec7bc
+Scoreboards/NFL/Rendered/CBS/Kickoff/TB at NO.png	664	84	cc704d5a8bc2285045df3e78c198fc3fa8962a472498d79a5c39bfd9cfbfb3b7
+Scoreboards/NFL/Rendered/CBS/Kickoff/TEN at JAX.png	664	84	1eab7d60a30275b6e33b22e8f42a921c88366d2d39a8cec8713a1f810dd12d9e
+Scoreboards/NFL/Rendered/CBS/Kickoff/WAS at PHI.png	664	84	c3eb456d2c323d0a2d3575791f952947ae5fbf341ce0477259693dbed771af0a
+Scoreboards/NFL/Rendered/ESPN/Away possession/ARI at LAR.png	787	84	983a943760467ddb893d4200bdb187ab48750353d95e9130d129b3de7cdcaf98
+Scoreboards/NFL/Rendered/ESPN/Away possession/ATL at CAR.png	787	84	078acb6b40abe3be5e8b91bd3a1ef1a98d7451204a90149ed413562968e7ee1f
+Scoreboards/NFL/Rendered/ESPN/Away possession/BAL at CIN.png	787	84	76dfc3eb56a3f1e71a05bd1f486c42b3804f505944003a2431302d21f10a4650
+Scoreboards/NFL/Rendered/ESPN/Away possession/BUF at DEN.png	787	84	deb4c47bb5d74e2338debd1381fa9b0f58fe686aed8574166b25a8b453d3e7fc
+Scoreboards/NFL/Rendered/ESPN/Away possession/CAR at ATL.png	787	84	351b7ec3a52f8ad6a57d761c62bf55fdfc60d89f6f47f68dcca09ad1629ed5f3
+Scoreboards/NFL/Rendered/ESPN/Away possession/CHI at DET.png	787	84	b64ce0a03b41ae027c0dad96054caee236f986f3c5ee7e5ce9ca6c38043bbb7b
+Scoreboards/NFL/Rendered/ESPN/Away possession/CIN at BAL.png	787	84	033ad9779ab809c93f275ca594dcfadf7838ded14530c1f9fb18361047e98830
+Scoreboards/NFL/Rendered/ESPN/Away possession/CLE at MIN.png	787	84	294bec3bc241aa39bf46e6f097aadf3f1753ca0b6afe43df6dc90ef2e9454f61
+Scoreboards/NFL/Rendered/ESPN/Away possession/DAL at NYG.png	787	84	d685ab39028a8bf966b0336421ae9d09c2d1d4ff5387d6b7e9a3b660989e343e
+Scoreboards/NFL/Rendered/ESPN/Away possession/DEN at KC.png	787	84	31098339c175cdda1ccdd2a41e046b8e72024ed3f125fa04ef5449c20fb293f3
+Scoreboards/NFL/Rendered/ESPN/Away possession/DET at CHI.png	787	84	a75383620a744957510e6e8df2cd53f6e85a5da41a6e44d9729fd605d0a6801d
+Scoreboards/NFL/Rendered/ESPN/Away possession/GB at PIT.png	787	84	732d2e530129006648be4130a9e0b8fc79204b3f78d378d0c5c1a0eacbd0336c
+Scoreboards/NFL/Rendered/ESPN/Away possession/HOU at IND.png	787	84	d66aba72a33bd41c311fccf034c4ec358ccd7131ef6da2250a87d72790ac45db
+Scoreboards/NFL/Rendered/ESPN/Away possession/IND at HOU.png	787	84	ca39417d68bce14ccf81c75c34655cf14d63cdc14d30e27e3fe875938b7b99bb
+Scoreboards/NFL/Rendered/ESPN/Away possession/JAX at TEN.png	787	84	39640ada8e4c4c8a7de108ac39da3b8b897165a2b9c6864d41eb6da4e5e69294
+Scoreboards/NFL/Rendered/ESPN/Away possession/KC at MIA.png	787	84	2355a23058971d53138e4b9137c4aea9238f329ded53095d80d08580fdf6515c
+Scoreboards/NFL/Rendered/ESPN/Away possession/LAC at LV.png	787	84	fbe3f16f173ec34771f6852bd23d8a2508fa60bfa74196c6da716afea33e5ec4
+Scoreboards/NFL/Rendered/ESPN/Away possession/LAR at ARI.png	787	84	5c0bebc84f1ee4011befe5d215ec0a270c4d590f402c0409cd64396601460bca
+Scoreboards/NFL/Rendered/ESPN/Away possession/LV at LAC.png	787	84	c8afccc22defb8b84e6ee720fd4b957eab6078f4175d0cc9821b0e8a1219c2be
+Scoreboards/NFL/Rendered/ESPN/Away possession/MIA at BUF.png	787	84	eb07ca612c09bca91bfedc6247f72205ee3a44ea014db4861e062431c992ae68
+Scoreboards/NFL/Rendered/ESPN/Away possession/MIN at GB.png	787	84	ef0aabf31756bc9a89fd1cf61daa8398a48e13d3b29ee67d79adff0b43b996e1
+Scoreboards/NFL/Rendered/ESPN/Away possession/NE at NYJ.png	787	84	0dd8954e0c42421bb1806d49ecad5e913111b8b647aedddb71229342bc76fcfb
+Scoreboards/NFL/Rendered/ESPN/Away possession/NO at TB.png	787	84	262d90cec97c21468add1f26dd4e2a2d88fe1e04d11e5fbb9d10c3e8cfae6a1d
+Scoreboards/NFL/Rendered/ESPN/Away possession/NYG at DAL.png	787	84	66644f089224731e71757efc439e16c1e0e684055828b14e4857ec9dd9d01b5d
+Scoreboards/NFL/Rendered/ESPN/Away possession/NYJ at NE.png	787	84	22ef3dd3920789fde5652181d5b934424611db9f4b558848d7ca1774a7202a0d
+Scoreboards/NFL/Rendered/ESPN/Away possession/PHI at WAS.png	787	84	0a1de5b0dc71b34054abb7c43018bcc15382d2e43acea2b1b571e62a8025c7d9
+Scoreboards/NFL/Rendered/ESPN/Away possession/PIT at CLE.png	787	84	7d172a06e2e5dfb8d6b3a70fd7ad08eb8f701459f2a1cfbd2655745c1546222f
+Scoreboards/NFL/Rendered/ESPN/Away possession/SEA at SF.png	787	84	e7f33b437d2b46523fc1b4d85b681bbcd1a8dad604d64b444e6f51edb0f01c5c
+Scoreboards/NFL/Rendered/ESPN/Away possession/SF at SEA.png	787	84	1cbfafb3608cb17452c583981071a65a2463e7d57027ecdcd5e2ba86eb115f07
+Scoreboards/NFL/Rendered/ESPN/Away possession/TB at NO.png	787	84	9f914bb9cb1555052c531cd525a8d38ea55093d28d0d57afac3f458ccbbbadfb
+Scoreboards/NFL/Rendered/ESPN/Away possession/TEN at JAX.png	787	84	3a81696c4d3bb9173c3aafbe03fb1cbb3250002bf47ed73316314f4995cc662c
+Scoreboards/NFL/Rendered/ESPN/Away possession/WAS at PHI.png	787	84	98d820714ce29bd2dc9fbe439c3afd616d146017da36bd799ccba0e9b14923db
+Scoreboards/NFL/Rendered/ESPN/Home possession/ARI at LAR.png	787	84	e01b59e7bc0de0f91eecb05d44de1bf22fb4001e7c28b61b890e53f620227801
+Scoreboards/NFL/Rendered/ESPN/Home possession/ATL at CAR.png	787	84	2eaf1dbe210bac74c1c1c7fa87b4c2e4d337c2d4926eb674178189d4ebfc89a4
+Scoreboards/NFL/Rendered/ESPN/Home possession/BAL at CIN.png	787	84	c729061d81608833674ba7c37c6f14f414d807b3631721387046327c2cc51fc8
+Scoreboards/NFL/Rendered/ESPN/Home possession/BUF at DEN.png	787	84	0e7502bd516b3f09d9712f4d4b9dd6066f671ad5c327933f29eb34e2b7488e31
+Scoreboards/NFL/Rendered/ESPN/Home possession/CAR at ATL.png	787	84	03b94061bea24d7b83eec88e9743c054b5afd4356dcea3ccc8cd62f9d69476c2
+Scoreboards/NFL/Rendered/ESPN/Home possession/CHI at DET.png	787	84	e3a11f18fbe29227c52bb5b81a9d17f477a60c534ef557178b2e0cdf424e169c
+Scoreboards/NFL/Rendered/ESPN/Home possession/CIN at BAL.png	787	84	1ae129f142afbb2d63298ba99e617daf446960c88e11ba9b7d2fba03b07b0b76
+Scoreboards/NFL/Rendered/ESPN/Home possession/CLE at MIN.png	787	84	38fb979c6867966f381679e7e0d04bc9eb458d16d74c48ce5f529fa4cfefd220
+Scoreboards/NFL/Rendered/ESPN/Home possession/DAL at NYG.png	787	84	68a0ee81aa19e47d1c0cd4a09f87d78537b790b354b19907f2a21e9ccc987381
+Scoreboards/NFL/Rendered/ESPN/Home possession/DEN at KC.png	787	84	c23e1ea9a436be8d8640950f4245aa1f06caeb46e332f52c0b4c1694a08dd194
+Scoreboards/NFL/Rendered/ESPN/Home possession/DET at CHI.png	787	84	d5743906ba3d938ed1378222458952521c01b6d596bee279b40101b9d3f6d95d
+Scoreboards/NFL/Rendered/ESPN/Home possession/GB at PIT.png	787	84	cd61186408aa5340acdb3ee34c0582cab12a895c91dd283bf0d5a99ad9b849f2
+Scoreboards/NFL/Rendered/ESPN/Home possession/HOU at IND.png	787	84	b6551119c2cc30c22e35fd74cb92f7eed3e66e4b865484c059242d21a6c41907
+Scoreboards/NFL/Rendered/ESPN/Home possession/IND at HOU.png	787	84	2894d6373c2e605d49c2e2af9a247de11967d3484d2320f6a9700d7900b18021
+Scoreboards/NFL/Rendered/ESPN/Home possession/JAX at TEN.png	787	84	f420e6224e13f4593adcc0954e9993d92bb6d6cdfbedf5a0e2a29007ea76de46
+Scoreboards/NFL/Rendered/ESPN/Home possession/KC at MIA.png	787	84	8ee217b6ed3f8c9d0be8f405ba874157a4cf11e6b4d835d771272fc7fce6a60d
+Scoreboards/NFL/Rendered/ESPN/Home possession/LAC at LV.png	787	84	f3ecf958e7057cb77c3e6e8409c3e51fdb738184e9bd2a3751e29f1eb0ea8865
+Scoreboards/NFL/Rendered/ESPN/Home possession/LAR at ARI.png	787	84	231fcdde669dbf64a1d481042f0266ef17fcdd19ae664f2e71d781e9eca85cbb
+Scoreboards/NFL/Rendered/ESPN/Home possession/LV at LAC.png	787	84	fd6ee40274ae5e0e39ea7e86f0ba97eecb1e515d7d542aa0c9a18cbbe6d27d6a
+Scoreboards/NFL/Rendered/ESPN/Home possession/MIA at BUF.png	787	84	abffc2625947680f4cd63dc1f4ce36cb5da882b20f5a2860cc039e7e5eb8d986
+Scoreboards/NFL/Rendered/ESPN/Home possession/MIN at GB.png	787	84	3b095fce24daef023f61a5dd565767dc15329e94e5c9803751ec6ea75e05173a
+Scoreboards/NFL/Rendered/ESPN/Home possession/NE at NYJ.png	787	84	dd39f3c1cd5a2cbdca51ad3200e6bfdb61b840b98a5fc2fe888255a334b27c84
+Scoreboards/NFL/Rendered/ESPN/Home possession/NO at TB.png	787	84	76c02b758cb7793f9b4466bc0742f720beebe8acdcba3ac88c76411addb2fde7
+Scoreboards/NFL/Rendered/ESPN/Home possession/NYG at DAL.png	787	84	9fa8f46a6326d53830ae403a4bbef9067275aac4165aca0598a89537c2bc6c7f
+Scoreboards/NFL/Rendered/ESPN/Home possession/NYJ at NE.png	787	84	487ec306d7fec47a73ede9eca46473dee30979a0be0a43e7b6c9ce918bf140a7
+Scoreboards/NFL/Rendered/ESPN/Home possession/PHI at WAS.png	787	84	75bf91a8ef93cec8dd647b9aa20e9970ee7e1e86aa5a7bb0e0cfb58e4c0f0f5a
+Scoreboards/NFL/Rendered/ESPN/Home possession/PIT at CLE.png	787	84	09bab561f67cec1016b95f96fda0607fdd182be258219b52fa159a47eba0170c
+Scoreboards/NFL/Rendered/ESPN/Home possession/SEA at SF.png	787	84	1e94a1cb4c9c57b524b94e127e67ecb18ae0b2f873d5636f9e1db191eebc30e1
+Scoreboards/NFL/Rendered/ESPN/Home possession/SF at SEA.png	787	84	1c5fa2d0180676c1196802a2d41aff9f06d14f2350a3654afc2496e16dfc9c23
+Scoreboards/NFL/Rendered/ESPN/Home possession/TB at NO.png	787	84	59af8ee1e9f2099ea91f37074c3238b7ec39de1968b5328c6aea59a425cd84df
+Scoreboards/NFL/Rendered/ESPN/Home possession/TEN at JAX.png	787	84	ed223ca021cec7c03b25b479d059e469e85356eff42e5663d8c11b9a79388711
+Scoreboards/NFL/Rendered/ESPN/Home possession/WAS at PHI.png	787	84	3a6403d9e93e6d0a94daccbda8f6747d00a45651d73e90221bd9ffc174217039
+Scoreboards/NFL/Rendered/ESPN/Kickoff/ARI at LAR.png	787	84	d62cc42a44dc4df6019cead621f89581175ad6164642aaec5f533c9fc88669de
+Scoreboards/NFL/Rendered/ESPN/Kickoff/ATL at CAR.png	787	84	54c09361a43654de690b3ff5fe22b1169ae63f64a93caaf7544ff48bd81a9787
+Scoreboards/NFL/Rendered/ESPN/Kickoff/BAL at CIN.png	787	84	55d707edbb318cabe203644bdf17adacce1895d4039f8110455113afe8a5d7da
+Scoreboards/NFL/Rendered/ESPN/Kickoff/BUF at DEN.png	787	84	c4d55e480e2a789b4a53c44322698ab2b5f49e8462d11a03b5c1edba3b2a647f
+Scoreboards/NFL/Rendered/ESPN/Kickoff/CAR at ATL.png	787	84	03d2657fcae7cd2880b29b06800c300777042f9c27d5d4b3328689346cdab9d7
+Scoreboards/NFL/Rendered/ESPN/Kickoff/CHI at DET.png	787	84	71aa80cc59f8bb84876316967e13946384cc10ceab4940d3f8aee52bb0e323cb
+Scoreboards/NFL/Rendered/ESPN/Kickoff/CIN at BAL.png	787	84	67ff1035743d8fea71f553b83cb5692da62fa3d7c3911084264f30b46f23658e
+Scoreboards/NFL/Rendered/ESPN/Kickoff/CLE at MIN.png	787	84	8f7be1e33b627df1735d4b404b0132df7c97b382fbc96b80fe6cc670a41f1a94
+Scoreboards/NFL/Rendered/ESPN/Kickoff/DAL at NYG.png	787	84	8d2581db8c7c70eaf4779e06b3d77441759c29570ef2fa7f0a8becd9695629b1
+Scoreboards/NFL/Rendered/ESPN/Kickoff/DEN at KC.png	787	84	61c9732caa641c7a7759dafcc49ff575d4a28d62d5838ff5c96516a9e186ead0
+Scoreboards/NFL/Rendered/ESPN/Kickoff/DET at CHI.png	787	84	ddaf03bfc6a76028412ab0207cad1f1956b91b069c477793e2a2119efec3da81
+Scoreboards/NFL/Rendered/ESPN/Kickoff/GB at PIT.png	787	84	83868bef684b2fd8e50172370171277cd660b02f248af1fca71cad9a1507162e
+Scoreboards/NFL/Rendered/ESPN/Kickoff/HOU at IND.png	787	84	e62b6f8d21390cd0945a5935b33b3de9eed1751d5c91640582db73fbbc3b1f3d
+Scoreboards/NFL/Rendered/ESPN/Kickoff/IND at HOU.png	787	84	479757ebf137a2756b72d90f36ca04201eb7dddd9a9ffafe405694e4a04056c0
+Scoreboards/NFL/Rendered/ESPN/Kickoff/JAX at TEN.png	787	84	a61efd1b650380bc9c757dd2056689302bc8956dd2d3538acaf3662e3aa1d03e
+Scoreboards/NFL/Rendered/ESPN/Kickoff/KC at MIA.png	787	84	2f88849f40eeb4e93a9bae82b48eae2564d92e4b21c236d95eb6fbc1fcd9f05d
+Scoreboards/NFL/Rendered/ESPN/Kickoff/LAC at LV.png	787	84	2aa6791b75287dfeb411b9caf4f752a20aaacf1a9ff58d60bc1139859b8b87e1
+Scoreboards/NFL/Rendered/ESPN/Kickoff/LAR at ARI.png	787	84	df18cd915132cb14599da4590ec3b7529f40658170eec7092273caa6f5b32a97
+Scoreboards/NFL/Rendered/ESPN/Kickoff/LV at LAC.png	787	84	364a4ad9756e1a1890d254687289e3acfd87369b4c06533577a11d4fbe071c38
+Scoreboards/NFL/Rendered/ESPN/Kickoff/MIA at BUF.png	787	84	43c794b7d092c05f1e374e882372395a70831c5b903af4b404c621a9b00c5ab4
+Scoreboards/NFL/Rendered/ESPN/Kickoff/MIN at GB.png	787	84	82c67d8ca79884db28a8aefec6233fcebe03d3b0f2fc1d6330f8e4ec9c436136
+Scoreboards/NFL/Rendered/ESPN/Kickoff/NE at NYJ.png	787	84	4cef0f8d7415dc8d3de1a305f19a503b00d6484cbfbf641a2b707e8728fde908
+Scoreboards/NFL/Rendered/ESPN/Kickoff/NO at TB.png	787	84	d8cf7fc8c6090a988c3b01905443802d22181fe3d9fbc1d557d7471e99c7f913
+Scoreboards/NFL/Rendered/ESPN/Kickoff/NYG at DAL.png	787	84	e0c41ae577ae9832ef97a7aff646232d318fac078e7ef327dcc13ebd316b39c4
+Scoreboards/NFL/Rendered/ESPN/Kickoff/NYJ at NE.png	787	84	102adc8160a6d05831a00a10d05e65538ce7b96cc96b07b895ccaa2a889d5ec9
+Scoreboards/NFL/Rendered/ESPN/Kickoff/PHI at WAS.png	787	84	53a4abc643cc03df2c13b9e4fe9f22a8aa1a0c46302ab5b0a8f26975040274b4
+Scoreboards/NFL/Rendered/ESPN/Kickoff/PIT at CLE.png	787	84	477786977da98a2723256a23685b529366908b8100a0b52ef407ba268d0e1715
+Scoreboards/NFL/Rendered/ESPN/Kickoff/SEA at SF.png	787	84	4c6a7d943566e2c02a4e4c6a9cfd3f6e82e06892d01a459d9fc0c88c3f5a5ae2
+Scoreboards/NFL/Rendered/ESPN/Kickoff/SF at SEA.png	787	84	a10ed6443c29d36ca38f91933d8c9a1cd103ec2d4021c0e18ee0cea8aebda120
+Scoreboards/NFL/Rendered/ESPN/Kickoff/TB at NO.png	787	84	725cd1f81e4aa1576c6fe3960d7af86901929292d0f957f5d781e7885ad4e20a
+Scoreboards/NFL/Rendered/ESPN/Kickoff/TEN at JAX.png	787	84	8c5766bc5aafda324d0881597cbd269aa430e88a05b72fcd8c08ebe70d488855
+Scoreboards/NFL/Rendered/ESPN/Kickoff/WAS at PHI.png	787	84	000d36b3881bbd32016790da5fae9d922a9fb18826a01cce5c57a8556048f7ef
+Scoreboards/NFL/Rendered/FOX/Away possession/ARI at LAR.png	576	126	a9c0e9363d669c86277d96c2d1bd8940ca95a3dfc01ea3291ee258573bec5f91
+Scoreboards/NFL/Rendered/FOX/Away possession/ATL at CAR.png	576	126	98e16db5bfb44d21817b83fd6e3fd8ce140807046d980f19632d12841fce5353
+Scoreboards/NFL/Rendered/FOX/Away possession/BAL at CIN.png	576	126	2d35f2a87d808ffb7c971c6a95b6cbaa80bf8643881a3e1f6d7a3596642014bb
+Scoreboards/NFL/Rendered/FOX/Away possession/BUF at DEN.png	576	126	db8716bc5898ba106101cfde75e906819369f27d56ca056ea7b30f87b2c0352f
+Scoreboards/NFL/Rendered/FOX/Away possession/CAR at ATL.png	576	126	d030f2f067feaf58e84858ca20d3608f8ba46c114bad005883c4be9de5bb6ded
+Scoreboards/NFL/Rendered/FOX/Away possession/CHI at DET.png	576	126	32634572bd898a81bc69977c85a79d1624d83430965c2cb52c54e3be16c59eb8
+Scoreboards/NFL/Rendered/FOX/Away possession/CIN at BAL.png	576	126	4e54cf608da48c1d361cadfa8393c315a55ba3f4f93e3ee868576ac4e0c66108
+Scoreboards/NFL/Rendered/FOX/Away possession/CLE at MIN.png	576	126	a69aedddac2336d4a5227d17b06810a699819cab91c7f2cdf4a0b75b4380ef79
+Scoreboards/NFL/Rendered/FOX/Away possession/DAL at NYG.png	576	126	1655678d38d43c00a777fd1532cb638c750239f84d496e617ca42718d8748d6b
+Scoreboards/NFL/Rendered/FOX/Away possession/DEN at KC.png	576	126	4f170f701cfda56aa1565439c4e15ac28cd9cbe388d563085bacdd8076e11e65
+Scoreboards/NFL/Rendered/FOX/Away possession/DET at CHI.png	576	126	5194ece73adc2a3fc768bda01610e26e702d20941a5692bd924181ab34265698
+Scoreboards/NFL/Rendered/FOX/Away possession/GB at PIT.png	576	126	2fc27f8b9805097553b74c786a92f435d70c22a3ee59e3f849594a6a959a4d9e
+Scoreboards/NFL/Rendered/FOX/Away possession/HOU at IND.png	576	126	80b7983cbaab54273079f23c275b8a74679afcdb38b8eaeb0eee2a49183a4764
+Scoreboards/NFL/Rendered/FOX/Away possession/IND at HOU.png	576	126	b2f4bf1ccd97a2116654a6299f644c159397b8115f897339332fcaf334805110
+Scoreboards/NFL/Rendered/FOX/Away possession/JAX at TEN.png	576	126	7f0dafc3cd3bac2e6119c0f68e1f5c177d9a43e5a688fde2f65813255bb11ec5
+Scoreboards/NFL/Rendered/FOX/Away possession/KC at MIA.png	576	126	20323ff81c8e044b340a627f950c908fbe797061a9c31c392d607780ee034121
+Scoreboards/NFL/Rendered/FOX/Away possession/LAC at LV.png	576	126	52fa1c30c701095c4f7bc29d03506563ba376ee185ccfe64ab526b82e353e184
+Scoreboards/NFL/Rendered/FOX/Away possession/LAR at ARI.png	576	126	659f821fc8da88af62b8fdbb8e60f7ddae89ae04dd5a7519f6a0378f63bf769d
+Scoreboards/NFL/Rendered/FOX/Away possession/LV at LAC.png	576	126	64e047663ba15e52d9ca3b84f3b069a118a96e8c4666f2432904752124307fa3
+Scoreboards/NFL/Rendered/FOX/Away possession/MIA at BUF.png	576	126	dc863904bd6c3efc52bcc25a724236f4a4df51717db5f62f6489339e1c30687e
+Scoreboards/NFL/Rendered/FOX/Away possession/MIN at GB.png	576	126	3c1fb09c60f5818fdf35d6813f09a7fcbbd77dd064afc779f4573d60ca70c5d0
+Scoreboards/NFL/Rendered/FOX/Away possession/NE at NYJ.png	576	126	d33d18a4418dd6e2d0c6591986a1bee291bbe5bd16b79d88be77f89e941c27d4
+Scoreboards/NFL/Rendered/FOX/Away possession/NO at TB.png	576	126	0a797935af6e44d06994d13e3bbbb629765ff0edc2e4d68ff935aec65971e208
+Scoreboards/NFL/Rendered/FOX/Away possession/NYG at DAL.png	576	126	eada5b0a5f89c155eab87ede3eafca6fb98e730cce25cc1e94a71b39296d06ed
+Scoreboards/NFL/Rendered/FOX/Away possession/NYJ at NE.png	576	126	76d01e7a69dfa3016ac94ea732fc9969a48b80101a90b9200fca966f957b8453
+Scoreboards/NFL/Rendered/FOX/Away possession/PHI at WAS.png	576	126	9449be118614fb78948ace404a6a08c77c8076276e11094d0b81d9f9d6a1fdca
+Scoreboards/NFL/Rendered/FOX/Away possession/PIT at CLE.png	576	126	e7244672ae60b52db4b7760d838aa887e536dfe4d589b46bcfa99f71483a6a6f
+Scoreboards/NFL/Rendered/FOX/Away possession/SEA at SF.png	576	126	da0be0ac938b42b21894163e8b78116ecb5193a2cd3f932be5b37be6c3f40616
+Scoreboards/NFL/Rendered/FOX/Away possession/SF at SEA.png	576	126	c4d7825d8a63ff086fdba06a0c4f85cbf74c439b8e882a8da1fcb2ca18c6d686
+Scoreboards/NFL/Rendered/FOX/Away possession/TB at NO.png	576	126	49c8ad8a989805c7163bd9fc7cb66b85db64ae862eb21dc0b35791a6b048c7b6
+Scoreboards/NFL/Rendered/FOX/Away possession/TEN at JAX.png	576	126	8a072089e0b84210cba222277a6dd16af6f4fc75520fe106c05341a99545aa86
+Scoreboards/NFL/Rendered/FOX/Away possession/WAS at PHI.png	576	126	d44b3bbc4d64ec4c456a6550831aab0d86284f84fa9527e765ca1a52e504d552
+Scoreboards/NFL/Rendered/FOX/Home possession/ARI at LAR.png	576	126	c46d13297e6db3327784690bac31c93687a758ebadbbfa0f32f3d15059c2ab53
+Scoreboards/NFL/Rendered/FOX/Home possession/ATL at CAR.png	576	126	36217ac980dbb94f6b261bdb6d68be20854da2e157bee0503b7dd0b318e24458
+Scoreboards/NFL/Rendered/FOX/Home possession/BAL at CIN.png	576	126	7c3daaf96f008f3e66c2229df51366900f60351dff292bcb7f3f584b49c0116a
+Scoreboards/NFL/Rendered/FOX/Home possession/BUF at DEN.png	576	126	bca6710f81f36c9d625e44eb8943cdd7a5c8c0d11b279ad2bec7720769ce93f6
+Scoreboards/NFL/Rendered/FOX/Home possession/CAR at ATL.png	576	126	37c1218a7417a6a26ca656d16e68b4df43687888b32fbd7469ad4a0ad3a6e097
+Scoreboards/NFL/Rendered/FOX/Home possession/CHI at DET.png	576	126	05871beb258857779d50f4abc2b3fa3cfdda11a83e34f522465bc257625f2b3c
+Scoreboards/NFL/Rendered/FOX/Home possession/CIN at BAL.png	576	126	5f615e4c260292e147c27019d7764511bf372de1b0ad28b26519cffcbdbdf8ac
+Scoreboards/NFL/Rendered/FOX/Home possession/CLE at MIN.png	576	126	ce00b18bab5039665f462a4942a022e4439fcd887dfd0a770b6c2fc1649a2ab9
+Scoreboards/NFL/Rendered/FOX/Home possession/DAL at NYG.png	576	126	05772cd1a4f1f1cae827e35549fad0f6bfc0b2e1dcddcd9b897cf12eaaa3f469
+Scoreboards/NFL/Rendered/FOX/Home possession/DEN at KC.png	576	126	dd156e4a4b25a024f3cdd6049ceb59dd1e0ad02fadde5141044fb20ccdfdc4aa
+Scoreboards/NFL/Rendered/FOX/Home possession/DET at CHI.png	576	126	12a88c5ae103621abf216ba46daf909acfe1becbfed447cad702f2c3e9bf5b21
+Scoreboards/NFL/Rendered/FOX/Home possession/GB at PIT.png	576	126	b3813259a624180945476722f5ee8febbb1f22ab9746a1775d25645bddda836b
+Scoreboards/NFL/Rendered/FOX/Home possession/HOU at IND.png	576	126	28a0feab273eb7bb18cfb99d8b30b1a39e051b80e3ca55ed994a44f5fbd16f2b
+Scoreboards/NFL/Rendered/FOX/Home possession/IND at HOU.png	576	126	2c2178b215c72566913319895c9dd9c32b4fe50e11127c4cc7ed0c59a7fe6b88
+Scoreboards/NFL/Rendered/FOX/Home possession/JAX at TEN.png	576	126	a43e396d2cef677b4d2e29b2f96bf3d9d0a3161d0878fca93b6eb048d9cf2083
+Scoreboards/NFL/Rendered/FOX/Home possession/KC at MIA.png	576	126	d8ee1bba2910aeea2e3591c2cff88f83e117b356f1b3515d11666d6beb8d9dac
+Scoreboards/NFL/Rendered/FOX/Home possession/LAC at LV.png	576	126	8c29629a641c48fc82e3f45d89f16d278f8b23da87dafb9a18f179f9f2484243
+Scoreboards/NFL/Rendered/FOX/Home possession/LAR at ARI.png	576	126	4113aaa4b6adbc5d50b36379eb7fe229497a0b3068fbfc9540f3080da4a7cb78
+Scoreboards/NFL/Rendered/FOX/Home possession/LV at LAC.png	576	126	46113d0c30aa8ed32d1b7c33a9d05bef269a97aa29596e0042c44420470d64f5
+Scoreboards/NFL/Rendered/FOX/Home possession/MIA at BUF.png	576	126	7ded7c56f391ec5d0a3572bedb70dfd42cb3f8e161d8729f1e5ec35bfd89697d
+Scoreboards/NFL/Rendered/FOX/Home possession/MIN at GB.png	576	126	601585f870964a64cd1e0409698e18b97f82394602c8c551ebb9b1bde83b372e
+Scoreboards/NFL/Rendered/FOX/Home possession/NE at NYJ.png	576	126	e4bb2669467c2e7f4664c06cd815ffc64b5bc63f6ea34a0be2a86ac14e2e84f1
+Scoreboards/NFL/Rendered/FOX/Home possession/NO at TB.png	576	126	c602b2232a1964ed2b3c667c1cf1a3ae563850a14dc92b7a68d8d04e6d0c6c40
+Scoreboards/NFL/Rendered/FOX/Home possession/NYG at DAL.png	576	126	5657c39d8caf926d8be34377ed7841dd3d24dbcb502c4835ca6e746e92058832
+Scoreboards/NFL/Rendered/FOX/Home possession/NYJ at NE.png	576	126	33f436269568f554ae27182cc25a10f5b44d9c2d4101d1bea53efe33155109fe
+Scoreboards/NFL/Rendered/FOX/Home possession/PHI at WAS.png	576	126	e58a2ea0a6255b5f9271079b45616f3e981c17634c624cce4454507a77c73ec3
+Scoreboards/NFL/Rendered/FOX/Home possession/PIT at CLE.png	576	126	d3b7537fd7db3c009babf850d68c7ce7067237338c1a1a62e2e9b91527a1f98e
+Scoreboards/NFL/Rendered/FOX/Home possession/SEA at SF.png	576	126	66ed4e629c683c28db79670c92b84ae58d114c4dc9351201047422036c26f0b7
+Scoreboards/NFL/Rendered/FOX/Home possession/SF at SEA.png	576	126	4d910627bf167523fa1057c4e280c8bf9d234281067fe3afa2f4b804e0f27fe5
+Scoreboards/NFL/Rendered/FOX/Home possession/TB at NO.png	576	126	817d4cf3a76407bfe78fa9ef3c210994caf4bef4a1856fbce9585d69e949c2bd
+Scoreboards/NFL/Rendered/FOX/Home possession/TEN at JAX.png	576	126	7ac6235bc20d83245f1a573119a22817f2df5210e872eec0e544a35c399038f3
+Scoreboards/NFL/Rendered/FOX/Home possession/WAS at PHI.png	576	126	b4e5bc20e8a69479e2a00e6e1cd5962af90abcd6d1650c5e18785dc16e98d14d
+Scoreboards/NFL/Rendered/FOX/Kickoff/ARI at LAR.png	576	126	62d9bb9184f31c8eb04c7a909fd24db6d516020ff11ae81101906c5a22a34f6c
+Scoreboards/NFL/Rendered/FOX/Kickoff/ATL at CAR.png	576	126	d36e69b74fa51392a4c66203b5d0b92d2050c36b9e8d12dbbb3b44b00715c8d8
+Scoreboards/NFL/Rendered/FOX/Kickoff/BAL at CIN.png	576	126	d108030ada2daee9edfc945f5151c64f10fb7dfb6446e28d11949c2e6a2ffdf4
+Scoreboards/NFL/Rendered/FOX/Kickoff/BUF at DEN.png	576	126	65b786068a417fdfb75b93fb455799613ff7bc427c5fc86481819b5a6ecd8be1
+Scoreboards/NFL/Rendered/FOX/Kickoff/CAR at ATL.png	576	126	d5b5865efa427fb3710862026776882f2eb91125f0ae597d3b7238ce48fff8fb
+Scoreboards/NFL/Rendered/FOX/Kickoff/CHI at DET.png	576	126	7c735718df64080f1c68ecf0d8d21add87fd34afc1d4a9c302353b97894a087e
+Scoreboards/NFL/Rendered/FOX/Kickoff/CIN at BAL.png	576	126	c21c4b591b856e0fe1e7dd91e953a0eb112763418fed4ed9bc38c280cca12a3a
+Scoreboards/NFL/Rendered/FOX/Kickoff/CLE at MIN.png	576	126	7e8b8e55546409041e430142be7f5eb9780253cbf79da2cc01deb123d078b501
+Scoreboards/NFL/Rendered/FOX/Kickoff/DAL at NYG.png	576	126	2625ec56816054065df99214cf7b4f1003c0450904deae034bf71d18b0d6525a
+Scoreboards/NFL/Rendered/FOX/Kickoff/DEN at KC.png	576	126	a8b5012833aae31a29ce45d84159693912b8232577b35ad0dd6275d59d27b265
+Scoreboards/NFL/Rendered/FOX/Kickoff/DET at CHI.png	576	126	1cd4eb203a1e349b4c8e6f8d9ae8caa7c202934aa9e70654f05c2b42792c8ae3
+Scoreboards/NFL/Rendered/FOX/Kickoff/GB at PIT.png	576	126	4ec70c5e0d4c4e8499c74abe6949c73c7f6c7a6502848d64e4bd8320e6ad66ed
+Scoreboards/NFL/Rendered/FOX/Kickoff/HOU at IND.png	576	126	457a30c7dfa1079651cf11f35c58416737b6f646f692a1bdd5995d833b70daea
+Scoreboards/NFL/Rendered/FOX/Kickoff/IND at HOU.png	576	126	98cc6d02b2e78ff0db724a3bb3cbf3b6bea6a5f6808bb29b1fb2541d220240d8
+Scoreboards/NFL/Rendered/FOX/Kickoff/JAX at TEN.png	576	126	2137d25b03e9b556bd3b77242da321b4659c9ed38daa7159131cee60248ca7bd
+Scoreboards/NFL/Rendered/FOX/Kickoff/KC at MIA.png	576	126	f54fb9b3bae74c89b2f2f4436305496f5ad383a5d259701883f9a4589017b045
+Scoreboards/NFL/Rendered/FOX/Kickoff/LAC at LV.png	576	126	ffcf989421293069518829f86f10b01681cb0c7840bb4bc9d1e58c064a87ef4b
+Scoreboards/NFL/Rendered/FOX/Kickoff/LAR at ARI.png	576	126	d46a3f3d503f9b31994492703ee06bb6cf7c6c169187a0e43eaa38140be09c77
+Scoreboards/NFL/Rendered/FOX/Kickoff/LV at LAC.png	576	126	eddf37974244c9c43d7c9a082c574cefa9d2e783eda90b96ac1a479dd3fbd510
+Scoreboards/NFL/Rendered/FOX/Kickoff/MIA at BUF.png	576	126	ebbfeba36b6dc5b3149a57a02546ea31259e8850263dc124f4177e0d1e618ed1
+Scoreboards/NFL/Rendered/FOX/Kickoff/MIN at GB.png	576	126	b8d23fc47ab53fd5033f08cd3266055c7f3f33f627eb4e8d8039dcba583807b2
+Scoreboards/NFL/Rendered/FOX/Kickoff/NE at NYJ.png	576	126	4363b10cc33cf1944bb8afae1037c7eda3caa711a127bae4a72f06f822d16b28
+Scoreboards/NFL/Rendered/FOX/Kickoff/NO at TB.png	576	126	44f610acd03e7628894d7e05135ae0ab30cba9bf9f84389e5b37d4fbf5501caf
+Scoreboards/NFL/Rendered/FOX/Kickoff/NYG at DAL.png	576	126	874a339a1503585a466326471668c8effe273e37cafa20a29cf7d733a5210492
+Scoreboards/NFL/Rendered/FOX/Kickoff/NYJ at NE.png	576	126	85ee5be8c995997a5638f301d96fb4400d8d5567861a0f83bd6883aa77bb094e
+Scoreboards/NFL/Rendered/FOX/Kickoff/PHI at WAS.png	576	126	c3c93d54f4ec2189977c3da524c6abf720334cf58d703c93a13c4145d68bf6ff
+Scoreboards/NFL/Rendered/FOX/Kickoff/PIT at CLE.png	576	126	8cf191293700d1e70a00421854c877a84d1411e6228772f51f1cfd0413052333
+Scoreboards/NFL/Rendered/FOX/Kickoff/SEA at SF.png	576	126	456ea816a9124bf43a8184602dade4a96de9a17c9c36eaabdb4bb3f0514ef909
+Scoreboards/NFL/Rendered/FOX/Kickoff/SF at SEA.png	576	126	929ed2b003740c1a165a1dac91eb4b1076c38255727d20a4be0f843339c38a53
+Scoreboards/NFL/Rendered/FOX/Kickoff/TB at NO.png	576	126	3f82a5ab37f037f52c660d08f4d223080b6b45c9a8054d96a8bbe473178bd32a
+Scoreboards/NFL/Rendered/FOX/Kickoff/TEN at JAX.png	576	126	8995b79249cf9f3503d9f92a80e78d6ab31bc60ab397fc17f3f1c15703d58bb3
+Scoreboards/NFL/Rendered/FOX/Kickoff/WAS at PHI.png	576	126	72a5d52534fd0370953ea9a7f7edb0937b0b9518b05d9d2c11c52c59d155f60c
+Uniforms/NFL/900000-Buffalo-Bills.png	96	16	057dc40e81e7e3d449d51a398ba9bd24c331845df522bcd03308c37bb9e61d06
+Uniforms/NFL/900001-Miami-Dolphins.png	64	16	83d29661800c727431c2754c50533d123298fab90debe80e687a23dc6cd46091
+Uniforms/NFL/900002-New-England-Patriots.png	96	16	8866798dbff2b48694e09dd4de3c98d11c2b2dda008d6e64336dbc14c5c87099
+Uniforms/NFL/900003-New-York-Jets.png	96	16	675ef916d1e95ed694823d7e5309f2e2eb6dcee497daab9d3dcfc6bccbee8638
+Uniforms/NFL/900004-Denver-Broncos.png	128	16	a575261da951cea3efc5af234c7dd76506fae5efc879c8c5e2dd0abf6f038a01
+Uniforms/NFL/900005-Kansas-City-Chiefs.png	48	16	5852adf3c325300644e887dacfc82d60955f505e6ad9ddd740156dd2c079470e
+Uniforms/NFL/900006-Los-Angeles-Chargers.png	128	16	0b5566ee9f997c06dbe18c2bf428803b40cedcd0081c7da7bb50abab5609e3af
+Uniforms/NFL/900007-Las-Vegas-Raiders.png	32	16	2711dc270d2f7fb0036ee5ce56812278e761f998ae132faafd122669a5dd8f80
+Uniforms/NFL/900008-Baltimore-Ravens.png	128	16	7f9323a8ca7b601435eab6862623dbb1ebee98565b274133f2e7060ede708d3c
+Uniforms/NFL/900009-Cincinnati-Bengals.png	112	16	c26ac4961019c5f590890f096dd81385e2d389e8d9dfa9919067c58eec0c14e1
+Uniforms/NFL/900010-Cleveland-Browns.png	96	16	2b72d402f74f233d34fc39991fea3a9a409dcd8f419d2690f578fcf13471d5e4
+Uniforms/NFL/900011-Pittsburgh-Steelers.png	96	16	1a891d960d246accc3170eda18e032ae866257fea0e36d5f74509f5984665e7e
+Uniforms/NFL/900012-Houston-Texans.png	96	16	46f20196d728b97cfac6e4ad703fd65a4f1b344ee655cd6ee5e67fb6d5a1c533
+Uniforms/NFL/900013-Indianapolis-Colts.png	48	16	c3a11513ee44f23aacc62fc28d3a29b03ecfcf5eec72a5a171c1b1d060122a20
+Uniforms/NFL/900014-Jacksonville-Jaguars.png	96	16	fc8edd4620ef24a8d0026eb2764152f38813ea7bd8b5044f6a6a72bec7a248aa
+Uniforms/NFL/900015-Tennessee-Titans.png	96	16	63a0ce675763790f4da577d043fe5fc93e49580a230c2527793550a682869ca7
+Uniforms/NFL/900016-Dallas-Cowboys.png	112	16	e51275f0e5bc5d3a72a6422b00c7778fb1af3ab0c99a8c44e3205e1b6fa9e7ab
+Uniforms/NFL/900017-New-York-Giants.png	96	16	0b102e4091f0d2ada550e113cfcda8d49be0c85928cd164e827e5dced5dee534
+Uniforms/NFL/900018-Philadelphia-Eagles.png	96	16	227589935bb7f10e130237171d80640f5af43e9851c0da0f5e121c628301dea0
+Uniforms/NFL/900019-Washington-Commanders.png	96	16	8ec6c6fc76702e437386b1ece64eb6c865f965b9a84b2816ee7374e3395169cd
+Uniforms/NFL/900020-Arizona-Cardinals.png	64	16	64a4cca18e9af279e5b75ae752af81d3f1521f33437bb3507e1b4e57c3a5c632
+Uniforms/NFL/900021-Los-Angeles-Rams.png	160	16	c6e3ced185e188ed8422c34c26f24936429a241f2cdb43ece2d4ec100f3ac4c8
+Uniforms/NFL/900022-San-Francisco-49ers.png	96	16	6a9e0f23f373aab088f2c53a756f554051274e99901511a24705d9e3331d4ca6
+Uniforms/NFL/900023-Seattle-Seahawks.png	96	16	565e88f5af1991fb492884297c9dc2f904fd07071fb9df682bf6a99a673842e0
+Uniforms/NFL/900024-Chicago-Bears.png	48	16	3f3d4baa03373348f12f9b97b5f5a1162ba011911644a8091796ec6751657bde
+Uniforms/NFL/900025-Detroit-Lions.png	64	16	236fe93ab6494a6812d40927417276751e635a67e40e64dc5ba8af73c01ba555
+Uniforms/NFL/900026-Green-Bay-Packers.png	64	16	54f10ca5457d55050582fa7e7db510e6dbcae8712ec3d6bfff2831cec9b59fd1
+Uniforms/NFL/900027-Minnesota-Vikings.png	96	16	f094e3d208884b5f5f14ca98e40d6cbd23387b01cccb7a5080ceb2f197507222
+Uniforms/NFL/900028-Atlanta-Falcons.png	96	16	55ef00fcae8b64e0618e140c95dfb445919fd74f634b2415ac6227ce38cfc451
+Uniforms/NFL/900029-Carolina-Panthers.png	144	16	fa9d9aceb929e1dfcf53475b9fc2b15d96fda1375ec986c9aa058592bd2e080d
+Uniforms/NFL/900030-New-Orleans-Saints.png	96	16	3c9e4d5d2f2bb05afd56f5ee14c396e6ee2ca290098ddd8283157c48abf719e9
+Uniforms/NFL/900031-Tampa-Bay-Buccaneers.png	96	16	605d6ff22a675f774f3536c6760e061403ba88cd9fdf7da290c7e3c4c1e1e72c

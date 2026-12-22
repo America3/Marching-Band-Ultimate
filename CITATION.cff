@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Credit is optional. If you share this project, you can use the citation below."
+title: "OpenBowl — Heisman 27 for iOS"
+type: software
+authors:
+  - name: JohnJailbreak
+    website: "https://github.com/JohnJailbreak"
+repository-code: "https://github.com/JohnJailbreak/OpenBowl"
+url: "https://github.com/JohnJailbreak/OpenBowl"
+license: 0BSD
+keywords:
+  - Swift
+  - SpriteKit
+  - football
+  - iOS

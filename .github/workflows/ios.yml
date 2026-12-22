@@ -1,0 +1,154 @@
+name: Heisman 27 iOS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, native-offline, field-parity, heisman-27]
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 25
+    outputs:
+      version: ${{ steps.package.outputs.version }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Run Swift gameplay checks
+        run: |
+          set -euo pipefail
+          xcrun swiftc Sources/PassingDrill.swift Tests/main.swift -o "$RUNNER_TEMP/drill-tests"
+          "$RUNNER_TEMP/drill-tests"
+      - name: Validate offline tables and full season simulations
+        run: |
+          set -euo pipefail
+          xcrun swiftc -O Sources/{PassingDrill,Match,CollegeData,SchoolData,College}.swift Tests/Offline.swift -o "$RUNNER_TEMP/season-tests"
+          "$RUNNER_TEMP/season-tests"
+      - name: Compile the iOS app
+        run: |
+          set -euo pipefail
+          xcodebuild -project NativePass.xcodeproj -scheme NativePass \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/Derived" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+      - name: Exercise the native screens in an iPhone simulator
+        if: github.ref != 'refs/heads/main'
+        timeout-minutes: 16
+        run: |
+          set -euo pipefail
+          echo "Building the simulator app"
+          xcodebuild -quiet -project NativePass.xcodeproj -scheme NativePass -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -sdk iphonesimulator \
+            -derivedDataPath "$RUNNER_TEMP/Smoke" ONLY_ACTIVE_ARCH=YES ARCHS="$(uname -m)" build
+          app="$RUNNER_TEMP/Smoke/Build/Products/Debug-iphonesimulator/NativePass.app"
+          bundle=$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")
+          xcrun simctl list runtimes
+          device=$(xcrun simctl list -j devices available | python3 -c 'import json,sys; d=json.load(sys.stdin)["devices"]; print(min((i["name"]!="iPhone 13", "iOS-18-" not in k, i["name"]!="iPhone 16", k, i["name"], i["udid"]) for k in d if "iOS-" in k for i in d[k] if i["name"].startswith("iPhone"))[-1])')
+          xcrun simctl list devices available | grep "$device"
+          echo "Booting $device"
+          xcrun simctl bootstatus "$device" -b
+          echo "Installing $bundle"
+          xcrun simctl install "$device" "$app"
+          echo "Launching the offline smoke checks"
+          xcrun simctl launch --stdout="$RUNNER_TEMP/stdout.log" --stderr="$RUNNER_TEMP/stderr.log" "$device" "$bundle" -OfflineSmoke
+          dir=$(xcrun simctl get_app_container "$device" "$bundle" data)/Documents
+          for attempt in {1..160}; do
+            if test -f "$dir/smoke-ok.txt"; then break; fi
+            sleep 1
+          done
+          ls -lh "$dir"
+          tail -50 "$RUNNER_TEMP/stderr.log" || true
+          mkdir -p "$RUNNER_TEMP/screens"
+          cp "$dir"/*.png "$RUNNER_TEMP/screens/" || true
+          for shot in 03-matchup 10-field 11-defense 12-punt 13-fg 14-aim 15-coverage 16-decision 20-kickoff 21-flight 22-return 23-result 24-handoff 25-fumble 26-dive 27-miss 28-jump 29-replay 45-sack 66-scored 80-turnover 81-long-kickoff 82-scramble-sack; do
+            if ! test -f "$dir/$shot.png"; then continue; fi
+            echo "::group::Preview $shot"
+            sips -Z 880 -s format jpeg -s formatOptions 75 "$dir/$shot.png" --out "$RUNNER_TEMP/preview.jpg"
+            base64 -i "$RUNNER_TEMP/preview.jpg" -b 650 | sed 's/^/PreviewData /'
+            echo "::endgroup::"
+          done
+          xcrun simctl shutdown "$device"
+          test -f "$dir/smoke-ok.txt"
+      - name: Keep test screenshots
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v6
+        with:
+          name: Heisman-27-simulator
+          path: ${{ runner.temp }}/screens
+          retention-days: 7
+      - name: Package unsigned app
+        id: package
+        run: |
+          set -euo pipefail
+          app="$RUNNER_TEMP/Derived/Build/Products/Release-iphoneos/NativePass.app"
+          test -x "$app/NativePass"
+          test -s "$app/Assets.car"
+          test "$(plutil -extract CFBundleDisplayName raw "$app/Info.plist")" = 'Heisman 27'
+          plutil -extract CFBundleIcons.CFBundlePrimaryIcon xml1 -o - "$app/Info.plist"
+          echo "version=$(plutil -extract CFBundleShortVersionString raw "$app/Info.plist")" >> "$GITHUB_OUTPUT"
+          if find "$app" \( -iname 'inspirational assets' -o -name '*.tsv' -o -name '*.ogg' \) | grep .; then
+            echo 'Unexpected reference files in app bundle'
+            exit 1
+          fi
+          plutil -lint "$app/Info.plist"
+          mkdir -p Payload
+          ditto "$app" Payload/NativePass.app
+          ditto -c -k --keepParent Payload Heisman-27-unsigned.ipa
+          unzip -tq Heisman-27-unsigned.ipa
+      - uses: actions/upload-artifact@v6
+        with:
+          name: Heisman-27-unsigned
+          path: Heisman-27-unsigned.ipa
+          if-no-files-found: error
+
+  release:
+    name: Publish IPA to Releases
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            RELEASE.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v7
+        with:
+          name: Heisman-27-unsigned
+          path: dist
+      - name: Publish the tested IPA
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ipa=dist/Heisman-27-unsigned.ipa
+          test -s "$ipa"
+          unzip -tq "$ipa"
+          unzip -Z1 "$ipa" | grep -Fx 'Payload/NativePass.app/NativePass'
+          build="${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}"
+          tag="build-$build"
+          latest=true
+          head_sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq '.sha')
+          if [[ "$head_sha" != "$GITHUB_SHA" ]]; then latest=false; fi
+          sha256=$(sha256sum "$ipa" | cut -d' ' -f1)
+          {
+            printf '**[Download Heisman 27 for iOS](%s/%s/releases/download/%s/Heisman-27-unsigned.ipa)** · iOS 16+ · Landscape\n\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$tag"
+            echo 'Sign the unsigned IPA for your device. If the bundle ID changes, export saves from the old app and import them in the new app.'
+            echo
+            if grep -Fxq "## $VERSION" RELEASE.md; then
+              awk -v heading="## $VERSION" '/^## /{active=($0==heading); next} active' RELEASE.md
+            fi
+            printf '\n[Controls and setup](https://github.com/JohnJailbreak/OpenBowl#playing) · [Development notes](https://github.com/JohnJailbreak/OpenBowl/blob/%s/PORTING.md)\n\n' "$GITHUB_SHA"
+            printf '<details><summary>Build %s · Verify download</summary>\n\nCommit `%s`\n\nSHA-256 `%s`\n\n</details>\n' "$build" "$GITHUB_SHA" "$sha256"
+          } > notes.md
+          gh release create "$tag" "$ipa" --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" --title "Heisman 27 v$VERSION · Build $build" \
+            --notes-file notes.md --latest="$latest"
+          echo "[Download Heisman-27-unsigned.ipa]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$tag/Heisman-27-unsigned.ipa)" >> "$GITHUB_STEP_SUMMARY"

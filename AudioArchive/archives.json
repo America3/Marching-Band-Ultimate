@@ -1,0 +1,97 @@
+{
+  "CFB27_01.zip": {
+    "clips": 8104,
+    "bytes": 490284752,
+    "sha256": "df6d0848a377899c12fe5d621806804a5654ff36434822b3020601d24013ba2b"
+  },
+  "CFB27_02.zip": {
+    "clips": 8325,
+    "bytes": 494094746,
+    "sha256": "588fc4885f0218c64c9a159bf00ea189db4a03cef218b1672ee68e70bcd7987e"
+  },
+  "CFB27_03.zip": {
+    "clips": 8139,
+    "bytes": 494243870,
+    "sha256": "deeff7d6337dcae70f30a72921f9b4dbb18e722484e71bdd7426ee47cc4db76a"
+  },
+  "CFB27_04.zip": {
+    "clips": 11086,
+    "bytes": 494079483,
+    "sha256": "56f775fa506607aa8b0464eace63a3c39c258482e7ea0c6621004086e97ec9df"
+  },
+  "CFB27_05.zip": {
+    "clips": 3398,
+    "bytes": 494405562,
+    "sha256": "38646f287efe598f4229fa5e0eec394faf152b4d910bdd093f103219ded43680"
+  },
+  "CFB27_06.zip": {
+    "clips": 3713,
+    "bytes": 493968207,
+    "sha256": "e855fd17ea1c452a4da8c5242e306c94d4e1240c1ce97d99f16f6d0c0641ad22"
+  },
+  "CFB27_07.zip": {
+    "clips": 3517,
+    "bytes": 494371036,
+    "sha256": "ab1a5367d3b9a42dd2d07b84ddd8162958c4e1ff749c405b15069c0d427b81f3"
+  },
+  "CFB27_08.zip": {
+    "clips": 3505,
+    "bytes": 493637491,
+    "sha256": "a37c39ac2ba1832fb305660479e6aed2a255f963d889a116a47255aad1ce348f"
+  },
+  "CFB27_09.zip": {
+    "clips": 3669,
+    "bytes": 493866195,
+    "sha256": "110166ac69e55436de8225830a7da23bff8893198283092e4da7d44d0cfd53e8"
+  },
+  "CFB27_10.zip": {
+    "clips": 4657,
+    "bytes": 494008116,
+    "sha256": "83a782dc0a70cf0873506e17873cfa6eb8f2cf2c6820f767085dd63508907ab1"
+  },
+  "CFB27_11.zip": {
+    "clips": 6598,
+    "bytes": 494165409,
+    "sha256": "34a6ac97178756bb4c8b23ede25e0b6fe74d1a5a6180f97d6f98e2e62e34c324"
+  },
+  "CFB27_12.zip": {
+    "clips": 4885,
+    "bytes": 495272675,
+    "sha256": "da639a79464aff53cb0e28ff26e46a84f781c08a7462439e265a814731288049"
+  },
+  "CFB27_13.zip": {
+    "clips": 7251,
+    "bytes": 492951059,
+    "sha256": "aa57ae690d4fb327be1767fea0836ba2de4d9439023584e999e670471034ff47"
+  },
+  "CFB27_14.zip": {
+    "clips": 10206,
+    "bytes": 494110755,
+    "sha256": "2bbdbddbbc2b19b3e2052deb41f4c7f25518d55e558b8401e10c9a07e7a70c3c"
+  },
+  "CFB27_15.zip": {
+    "clips": 15362,
+    "bytes": 489533989,
+    "sha256": "4dfda7123f6e8ff69fb80a394ccf08a9f667961292ad15e4b7f629e520853c41"
+  },
+  "CFB27_16.zip": {
+    "clips": 1661,
+    "bytes": 485941453,
+    "sha256": "f75a442c77eb52aa9d9d724349f919a7a132a55d1f8f9c5a09a84dbc0f4730a1"
+  },
+  "CFB27_17.zip": {
+    "clips": 919,
+    "bytes": 486700876,
+    "sha256": "6d7cc710c90325ef5f803a7f828b733672a5c56cb24daa7a66d3cc3744471f34"
+  },
+  "CFB27_18.zip": {
+    "clips": 618,
+    "bytes": 493906451,
+    "sha256": "69fe863485549d5e06b80646195ac0406ae831fe29b5d2c1ac0bc11c226a85d3"
+  },
+  "CFB27_19.zip": {
+    "clips": 1354,
+    "bytes": 493144173,
+    "sha256": "a75778f779a2662232f18afacd210b28a5e696d6b526d47ff6b6eb4fe2b20393"
+  }
+}

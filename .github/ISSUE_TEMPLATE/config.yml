@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question
+    url: https://github.com/JohnJailbreak/OpenBowl/discussions/categories/q-a
+    about: Get help installing, playing or building the game.
+  - name: Suggest a feature
+    url: https://github.com/JohnJailbreak/OpenBowl/discussions/categories/ideas
+    about: Share an idea or discuss a gameplay change.
+  - name: Show what you made
+    url: https://github.com/JohnJailbreak/OpenBowl/discussions/categories/show-and-tell
+    about: Share a fork, tool or design with the OpenBowl community.

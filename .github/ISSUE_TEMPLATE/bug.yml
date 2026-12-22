@@ -1,0 +1,32 @@
+name: Game or app bug
+description: Report unexpected behavior in Heisman 27.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the game. Keep private data, raw logs, saves and network captures out of this public issue. [Report security problems privately](https://github.com/JohnJailbreak/OpenBowl/security/advisories/new).
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: Tell us what you saw and what you expected.
+      placeholder: On a punt return my nearest blocker stopped moving after the catch.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the drill, mode, teams, difficulty or gestures if relevant.
+      placeholder: Hold Export Debug Log in Extras, choose Punt Return, then…
+  - type: input
+    id: setup
+    attributes:
+      label: Build, device and iOS version
+      placeholder: "Example — 0.18.0 build 75.1, iPhone 13, iOS 17"
+  - type: textarea
+    id: media
+    attributes:
+      label: Optional screenshot or clip
+      description: Crop private details and include a timestamp if possible.

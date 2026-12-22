@@ -1,0 +1,289 @@
+network	away_uid	home_uid	state	possession	away_score	home_score	quarter	clock	down	away_timeouts	home_timeouts	file
+CBS	900001	900000	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/MIA at BUF.png
+CBS	900001	900000	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/MIA at BUF.png
+CBS	900001	900000	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/MIA at BUF.png
+ESPN	900001	900000	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/MIA at BUF.png
+ESPN	900001	900000	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/MIA at BUF.png
+ESPN	900001	900000	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/MIA at BUF.png
+FOX	900001	900000	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/MIA at BUF.png
+FOX	900001	900000	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/MIA at BUF.png
+FOX	900001	900000	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/MIA at BUF.png
+CBS	900005	900001	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/KC at MIA.png
+CBS	900005	900001	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/KC at MIA.png
+CBS	900005	900001	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/KC at MIA.png
+ESPN	900005	900001	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/KC at MIA.png
+ESPN	900005	900001	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/KC at MIA.png
+ESPN	900005	900001	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/KC at MIA.png
+FOX	900005	900001	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/KC at MIA.png
+FOX	900005	900001	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/KC at MIA.png
+FOX	900005	900001	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/KC at MIA.png
+CBS	900003	900002	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/NYJ at NE.png
+CBS	900003	900002	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/NYJ at NE.png
+CBS	900003	900002	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/NYJ at NE.png
+ESPN	900003	900002	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/NYJ at NE.png
+ESPN	900003	900002	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/NYJ at NE.png
+ESPN	900003	900002	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/NYJ at NE.png
+FOX	900003	900002	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/NYJ at NE.png
+FOX	900003	900002	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/NYJ at NE.png
+FOX	900003	900002	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/NYJ at NE.png
+CBS	900002	900003	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/NE at NYJ.png
+CBS	900002	900003	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/NE at NYJ.png
+CBS	900002	900003	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/NE at NYJ.png
+ESPN	900002	900003	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/NE at NYJ.png
+ESPN	900002	900003	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/NE at NYJ.png
+ESPN	900002	900003	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/NE at NYJ.png
+FOX	900002	900003	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/NE at NYJ.png
+FOX	900002	900003	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/NE at NYJ.png
+FOX	900002	900003	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/NE at NYJ.png
+CBS	900000	900004	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/BUF at DEN.png
+CBS	900000	900004	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/BUF at DEN.png
+CBS	900000	900004	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/BUF at DEN.png
+ESPN	900000	900004	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/BUF at DEN.png
+ESPN	900000	900004	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/BUF at DEN.png
+ESPN	900000	900004	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/BUF at DEN.png
+FOX	900000	900004	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/BUF at DEN.png
+FOX	900000	900004	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/BUF at DEN.png
+FOX	900000	900004	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/BUF at DEN.png
+CBS	900004	900005	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/DEN at KC.png
+CBS	900004	900005	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/DEN at KC.png
+CBS	900004	900005	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/DEN at KC.png
+ESPN	900004	900005	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/DEN at KC.png
+ESPN	900004	900005	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/DEN at KC.png
+ESPN	900004	900005	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/DEN at KC.png
+FOX	900004	900005	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/DEN at KC.png
+FOX	900004	900005	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/DEN at KC.png
+FOX	900004	900005	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/DEN at KC.png
+CBS	900007	900006	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/LV at LAC.png
+CBS	900007	900006	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/LV at LAC.png
+CBS	900007	900006	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/LV at LAC.png
+ESPN	900007	900006	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/LV at LAC.png
+ESPN	900007	900006	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/LV at LAC.png
+ESPN	900007	900006	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/LV at LAC.png
+FOX	900007	900006	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/LV at LAC.png
+FOX	900007	900006	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/LV at LAC.png
+FOX	900007	900006	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/LV at LAC.png
+CBS	900006	900007	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/LAC at LV.png
+CBS	900006	900007	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/LAC at LV.png
+CBS	900006	900007	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/LAC at LV.png
+ESPN	900006	900007	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/LAC at LV.png
+ESPN	900006	900007	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/LAC at LV.png
+ESPN	900006	900007	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/LAC at LV.png
+FOX	900006	900007	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/LAC at LV.png
+FOX	900006	900007	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/LAC at LV.png
+FOX	900006	900007	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/LAC at LV.png
+CBS	900009	900008	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/CIN at BAL.png
+CBS	900009	900008	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/CIN at BAL.png
+CBS	900009	900008	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/CIN at BAL.png
+ESPN	900009	900008	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/CIN at BAL.png
+ESPN	900009	900008	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/CIN at BAL.png
+ESPN	900009	900008	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/CIN at BAL.png
+FOX	900009	900008	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/CIN at BAL.png
+FOX	900009	900008	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/CIN at BAL.png
+FOX	900009	900008	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/CIN at BAL.png
+CBS	900008	900009	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/BAL at CIN.png
+CBS	900008	900009	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/BAL at CIN.png
+CBS	900008	900009	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/BAL at CIN.png
+ESPN	900008	900009	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/BAL at CIN.png
+ESPN	900008	900009	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/BAL at CIN.png
+ESPN	900008	900009	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/BAL at CIN.png
+FOX	900008	900009	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/BAL at CIN.png
+FOX	900008	900009	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/BAL at CIN.png
+FOX	900008	900009	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/BAL at CIN.png
+CBS	900011	900010	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/PIT at CLE.png
+CBS	900011	900010	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/PIT at CLE.png
+CBS	900011	900010	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/PIT at CLE.png
+ESPN	900011	900010	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/PIT at CLE.png
+ESPN	900011	900010	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/PIT at CLE.png
+ESPN	900011	900010	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/PIT at CLE.png
+FOX	900011	900010	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/PIT at CLE.png
+FOX	900011	900010	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/PIT at CLE.png
+FOX	900011	900010	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/PIT at CLE.png
+CBS	900026	900011	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/GB at PIT.png
+CBS	900026	900011	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/GB at PIT.png
+CBS	900026	900011	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/GB at PIT.png
+ESPN	900026	900011	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/GB at PIT.png
+ESPN	900026	900011	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/GB at PIT.png
+ESPN	900026	900011	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/GB at PIT.png
+FOX	900026	900011	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/GB at PIT.png
+FOX	900026	900011	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/GB at PIT.png
+FOX	900026	900011	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/GB at PIT.png
+CBS	900013	900012	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/IND at HOU.png
+CBS	900013	900012	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/IND at HOU.png
+CBS	900013	900012	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/IND at HOU.png
+ESPN	900013	900012	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/IND at HOU.png
+ESPN	900013	900012	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/IND at HOU.png
+ESPN	900013	900012	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/IND at HOU.png
+FOX	900013	900012	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/IND at HOU.png
+FOX	900013	900012	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/IND at HOU.png
+FOX	900013	900012	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/IND at HOU.png
+CBS	900012	900013	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/HOU at IND.png
+CBS	900012	900013	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/HOU at IND.png
+CBS	900012	900013	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/HOU at IND.png
+ESPN	900012	900013	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/HOU at IND.png
+ESPN	900012	900013	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/HOU at IND.png
+ESPN	900012	900013	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/HOU at IND.png
+FOX	900012	900013	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/HOU at IND.png
+FOX	900012	900013	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/HOU at IND.png
+FOX	900012	900013	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/HOU at IND.png
+CBS	900015	900014	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/TEN at JAX.png
+CBS	900015	900014	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/TEN at JAX.png
+CBS	900015	900014	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/TEN at JAX.png
+ESPN	900015	900014	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/TEN at JAX.png
+ESPN	900015	900014	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/TEN at JAX.png
+ESPN	900015	900014	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/TEN at JAX.png
+FOX	900015	900014	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/TEN at JAX.png
+FOX	900015	900014	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/TEN at JAX.png
+FOX	900015	900014	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/TEN at JAX.png
+CBS	900014	900015	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/JAX at TEN.png
+CBS	900014	900015	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/JAX at TEN.png
+CBS	900014	900015	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/JAX at TEN.png
+ESPN	900014	900015	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/JAX at TEN.png
+ESPN	900014	900015	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/JAX at TEN.png
+ESPN	900014	900015	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/JAX at TEN.png
+FOX	900014	900015	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/JAX at TEN.png
+FOX	900014	900015	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/JAX at TEN.png
+FOX	900014	900015	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/JAX at TEN.png
+CBS	900017	900016	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/NYG at DAL.png
+CBS	900017	900016	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/NYG at DAL.png
+CBS	900017	900016	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/NYG at DAL.png
+ESPN	900017	900016	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/NYG at DAL.png
+ESPN	900017	900016	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/NYG at DAL.png
+ESPN	900017	900016	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/NYG at DAL.png
+FOX	900017	900016	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/NYG at DAL.png
+FOX	900017	900016	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/NYG at DAL.png
+FOX	900017	900016	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/NYG at DAL.png
+CBS	900016	900017	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/DAL at NYG.png
+CBS	900016	900017	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/DAL at NYG.png
+CBS	900016	900017	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/DAL at NYG.png
+ESPN	900016	900017	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/DAL at NYG.png
+ESPN	900016	900017	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/DAL at NYG.png
+ESPN	900016	900017	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/DAL at NYG.png
+FOX	900016	900017	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/DAL at NYG.png
+FOX	900016	900017	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/DAL at NYG.png
+FOX	900016	900017	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/DAL at NYG.png
+CBS	900019	900018	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/WAS at PHI.png
+CBS	900019	900018	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/WAS at PHI.png
+CBS	900019	900018	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/WAS at PHI.png
+ESPN	900019	900018	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/WAS at PHI.png
+ESPN	900019	900018	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/WAS at PHI.png
+ESPN	900019	900018	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/WAS at PHI.png
+FOX	900019	900018	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/WAS at PHI.png
+FOX	900019	900018	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/WAS at PHI.png
+FOX	900019	900018	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/WAS at PHI.png
+CBS	900018	900019	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/PHI at WAS.png
+CBS	900018	900019	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/PHI at WAS.png
+CBS	900018	900019	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/PHI at WAS.png
+ESPN	900018	900019	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/PHI at WAS.png
+ESPN	900018	900019	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/PHI at WAS.png
+ESPN	900018	900019	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/PHI at WAS.png
+FOX	900018	900019	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/PHI at WAS.png
+FOX	900018	900019	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/PHI at WAS.png
+FOX	900018	900019	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/PHI at WAS.png
+CBS	900021	900020	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/LAR at ARI.png
+CBS	900021	900020	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/LAR at ARI.png
+CBS	900021	900020	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/LAR at ARI.png
+ESPN	900021	900020	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/LAR at ARI.png
+ESPN	900021	900020	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/LAR at ARI.png
+ESPN	900021	900020	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/LAR at ARI.png
+FOX	900021	900020	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/LAR at ARI.png
+FOX	900021	900020	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/LAR at ARI.png
+FOX	900021	900020	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/LAR at ARI.png
+CBS	900020	900021	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/ARI at LAR.png
+CBS	900020	900021	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/ARI at LAR.png
+CBS	900020	900021	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/ARI at LAR.png
+ESPN	900020	900021	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/ARI at LAR.png
+ESPN	900020	900021	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/ARI at LAR.png
+ESPN	900020	900021	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/ARI at LAR.png
+FOX	900020	900021	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/ARI at LAR.png
+FOX	900020	900021	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/ARI at LAR.png
+FOX	900020	900021	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/ARI at LAR.png
+CBS	900023	900022	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/SEA at SF.png
+CBS	900023	900022	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/SEA at SF.png
+CBS	900023	900022	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/SEA at SF.png
+ESPN	900023	900022	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/SEA at SF.png
+ESPN	900023	900022	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/SEA at SF.png
+ESPN	900023	900022	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/SEA at SF.png
+FOX	900023	900022	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/SEA at SF.png
+FOX	900023	900022	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/SEA at SF.png
+FOX	900023	900022	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/SEA at SF.png
+CBS	900022	900023	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/SF at SEA.png
+CBS	900022	900023	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/SF at SEA.png
+CBS	900022	900023	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/SF at SEA.png
+ESPN	900022	900023	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/SF at SEA.png
+ESPN	900022	900023	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/SF at SEA.png
+ESPN	900022	900023	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/SF at SEA.png
+FOX	900022	900023	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/SF at SEA.png
+FOX	900022	900023	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/SF at SEA.png
+FOX	900022	900023	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/SF at SEA.png
+CBS	900025	900024	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/DET at CHI.png
+CBS	900025	900024	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/DET at CHI.png
+CBS	900025	900024	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/DET at CHI.png
+ESPN	900025	900024	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/DET at CHI.png
+ESPN	900025	900024	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/DET at CHI.png
+ESPN	900025	900024	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/DET at CHI.png
+FOX	900025	900024	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/DET at CHI.png
+FOX	900025	900024	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/DET at CHI.png
+FOX	900025	900024	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/DET at CHI.png
+CBS	900024	900025	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/CHI at DET.png
+CBS	900024	900025	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/CHI at DET.png
+CBS	900024	900025	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/CHI at DET.png
+ESPN	900024	900025	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/CHI at DET.png
+ESPN	900024	900025	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/CHI at DET.png
+ESPN	900024	900025	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/CHI at DET.png
+FOX	900024	900025	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/CHI at DET.png
+FOX	900024	900025	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/CHI at DET.png
+FOX	900024	900025	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/CHI at DET.png
+CBS	900027	900026	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/MIN at GB.png
+CBS	900027	900026	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/MIN at GB.png
+CBS	900027	900026	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/MIN at GB.png
+ESPN	900027	900026	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/MIN at GB.png
+ESPN	900027	900026	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/MIN at GB.png
+ESPN	900027	900026	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/MIN at GB.png
+FOX	900027	900026	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/MIN at GB.png
+FOX	900027	900026	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/MIN at GB.png
+FOX	900027	900026	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/MIN at GB.png
+CBS	900010	900027	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/CLE at MIN.png
+CBS	900010	900027	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/CLE at MIN.png
+CBS	900010	900027	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/CLE at MIN.png
+ESPN	900010	900027	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/CLE at MIN.png
+ESPN	900010	900027	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/CLE at MIN.png
+ESPN	900010	900027	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/CLE at MIN.png
+FOX	900010	900027	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/CLE at MIN.png
+FOX	900010	900027	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/CLE at MIN.png
+FOX	900010	900027	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/CLE at MIN.png
+CBS	900029	900028	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/CAR at ATL.png
+CBS	900029	900028	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/CAR at ATL.png
+CBS	900029	900028	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/CAR at ATL.png
+ESPN	900029	900028	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/CAR at ATL.png
+ESPN	900029	900028	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/CAR at ATL.png
+ESPN	900029	900028	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/CAR at ATL.png
+FOX	900029	900028	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/CAR at ATL.png
+FOX	900029	900028	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/CAR at ATL.png
+FOX	900029	900028	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/CAR at ATL.png
+CBS	900028	900029	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/ATL at CAR.png
+CBS	900028	900029	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/ATL at CAR.png
+CBS	900028	900029	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/ATL at CAR.png
+ESPN	900028	900029	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/ATL at CAR.png
+ESPN	900028	900029	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/ATL at CAR.png
+ESPN	900028	900029	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/ATL at CAR.png
+FOX	900028	900029	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/ATL at CAR.png
+FOX	900028	900029	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/ATL at CAR.png
+FOX	900028	900029	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/ATL at CAR.png
+CBS	900031	900030	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/TB at NO.png
+CBS	900031	900030	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/TB at NO.png
+CBS	900031	900030	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/TB at NO.png
+ESPN	900031	900030	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/TB at NO.png
+ESPN	900031	900030	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/TB at NO.png
+ESPN	900031	900030	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/TB at NO.png
+FOX	900031	900030	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/TB at NO.png
+FOX	900031	900030	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/TB at NO.png
+FOX	900031	900030	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/TB at NO.png
+CBS	900030	900031	Kickoff	away	0	0	1st	1:00		3	3	Rendered/CBS/Kickoff/NO at TB.png
+CBS	900030	900031	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/CBS/Away possession/NO at TB.png
+CBS	900030	900031	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/CBS/Home possession/NO at TB.png
+ESPN	900030	900031	Kickoff	away	0	0	1st	1:00		3	3	Rendered/ESPN/Kickoff/NO at TB.png
+ESPN	900030	900031	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/ESPN/Away possession/NO at TB.png
+ESPN	900030	900031	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/ESPN/Home possession/NO at TB.png
+FOX	900030	900031	Kickoff	away	0	0	1st	1:00		3	3	Rendered/FOX/Kickoff/NO at TB.png
+FOX	900030	900031	Away possession	away	0	0	1st	0:55	1st & 10	3	3	Rendered/FOX/Away possession/NO at TB.png
+FOX	900030	900031	Home possession	home	17	14	4th	0:23	3rd & 6	1	2	Rendered/FOX/Home possession/NO at TB.png
